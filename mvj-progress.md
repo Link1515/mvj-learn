@@ -3,7 +3,7 @@
 ```json
 {
   "schema_version": "1.0",
-  "revision": 37,
+  "revision": 38,
   "profile": {
     "goal": "Japan travel communication",
     "native_language": "zh-Hant",
@@ -16,20 +16,21 @@
   },
   "calendar": {
     "start_date": "2026-12-07",
-    "last_session_date": "2026-12-10",
+    "last_session_date": "2026-12-11",
     "date_confidence": "known",
-    "learning_day_index": 4
+    "learning_day_index": 5
   },
   "totals": {
-    "sessions": 5,
-    "planned_minutes": 45,
+    "sessions": 6,
+    "planned_minutes": 50,
     "known_actual_minutes": 0,
     "sessions_with_known_actual_minutes": 0,
     "active_dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "task_states": {
@@ -69,9 +70,10 @@
         "D3N03",
         "D3N06",
         "D4O01",
-        "D4B02"
+        "D4B02",
+        "D5Q02"
       ],
-      "last_assessed_date": "2026-12-10",
+      "last_assessed_date": "2026-12-11",
       "weaknesses": [
         "L3 暫定：已有當日主動表達及一次熟悉文字任務成功；尚未符合 L4 跨日門檻。",
         "重述後仍不懂時需要其他修復策略。",
@@ -80,7 +82,8 @@
         "Day 3 求重述首次正確；搭話語句首次混淆 mi/ri，補強及後續模擬正確；仍未取得第二次完整獨立 R01 任務。",
         "Day 3 後段混合小考及情境正確提出重述請求；屬當日再練，保留原到期日，未證實理解重述。",
         "Day 4 搭話隔日首次正確；未新增完整獨立任務，L3 維持。",
-        "Day 4 追加：噪音未聽清情境正確要求重述；提前複習，不更改12/11到期。"
+        "Day 4 追加：噪音未聽清情境正確要求重述；提前複習，不更改12/11到期。",
+        "Day 5：要求重述句隔日首次無提示文字提取正確；未核驗是否回看及實際間隔是否滿24小時；未測聽力、口說及發音。"
       ]
     },
     "R02": {
@@ -164,15 +167,17 @@
         "D4O03",
         "D4Q02",
         "D4B01",
-        "D4B10"
+        "D4B10",
+        "D5Q01"
       ],
-      "last_assessed_date": "2026-12-10",
+      "last_assessed_date": "2026-12-11",
       "weaknesses": [
         "當日新語句無提示文字提取成功，尚未測跨日保留。",
         "有中文情境引導完成兩種修復請求；未證實理解重述內容或有效恢復溝通。",
         "確認理解句型尚未教學；未測聽力、口說及發音。",
         "Day 4 放慢句隔日首次正確，但混合小考誤用重述句（0分），補強後2分；需次日確認情境選擇，尚未教確認理解。",
-        "Day 4 追加：放慢情境首次兩題正確；同日補強，保留12/11到期；確認理解仍未教。"
+        "Day 4 追加：放慢情境首次兩題正確；同日補強，保留12/11到期；確認理解仍未教。",
+        "Day 5：放慢請求句隔日首次無提示文字提取正確，能與要求重述情境區分；確認理解句型仍未教；未測聽力、口說及發音。"
       ]
     },
     "N01": {
@@ -201,14 +206,17 @@
         "D4Q03",
         "D4B03",
         "D4B04",
-        "D4B09"
+        "D4B09",
+        "D5Q03",
+        "D5Q06"
       ],
-      "last_assessed_date": "2026-12-10",
+      "last_assessed_date": "2026-12-11",
       "weaknesses": [
         "可用羅馬拼音組合一個、兩個及購買請求，尚未測跨日保留。",
         "いくつですか？已教學曝光，尚未獨立評估理解；人數及其他數量尚未教。",
         "僅有單輪文字回覆，未證實完整獨立任務、聽力或口說。",
-        "Day 4 追加：兩個首次 fa/fu 混淆，補強及後續小考正確；一個正確；尚未測跨日保留。"
+        "Day 4 追加：兩個首次 fa/fu 混淆，補強及後續小考正確；一個正確；尚未測跨日保留。",
+        "Day 5：一個、兩個均隔日首次無提示文字提取正確；未核驗是否回看及實際間隔是否滿24小時；其他數量、人數、聽力、口說及發音仍未測。"
       ]
     },
     "C01": {
@@ -234,12 +242,15 @@
         "D4B06",
         "D4B07",
         "D4B08",
-        "D4BT01"
+        "D4BT01",
+        "D5Q04",
+        "D5Q05"
       ],
-      "last_assessed_date": "2026-12-10",
+      "last_assessed_date": "2026-12-11",
       "weaknesses": [
         "熟悉購物袋問句四選一辨識正確，僅一次文字理解證據；能依中文情境接受或拒絕。",
-        "筷子問句已教學曝光，未獨立測理解；加熱問句未教；未測獨立完整任務、聽力、口說或發音。"
+        "筷子問句已教學曝光，未獨立測理解；加熱問句未教；未測獨立完整任務、聽力、口說或發音。",
+        "Day 5：筷子及購物袋問句隔日首次四選一文字辨識皆正確；選擇題不代表自由提取；加熱問句、完整獨立任務、聽力、口說及發音仍未測。"
       ]
     }
   },
@@ -381,7 +392,7 @@
         "C01"
       ],
       "status_by_dimension": {
-        "reading": "unknown",
+        "reading": "emerging",
         "text_recall": "unknown",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
@@ -406,10 +417,10 @@
       "target_id": "R01_CH02",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D3Q01",
-      "interval_days": 3,
-      "stage": 3,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q02",
+      "interval_days": 7,
+      "stage": 4,
+      "due_date": "2026-12-18",
       "due_day": null,
       "status": "scheduled"
     },
@@ -454,10 +465,10 @@
       "target_id": "R03_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D4Q02",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q01",
+      "interval_days": 3,
+      "stage": 3,
+      "due_date": "2026-12-14",
       "due_day": null,
       "status": "scheduled"
     },
@@ -466,10 +477,10 @@
       "target_id": "N01_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D4Q03",
-      "interval_days": 1,
-      "stage": 2,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q06",
+      "interval_days": 3,
+      "stage": 3,
+      "due_date": "2026-12-14",
       "due_day": null,
       "status": "scheduled"
     },
@@ -478,10 +489,10 @@
       "target_id": "N01_CH02",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D4B03",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q03",
+      "interval_days": 3,
+      "stage": 3,
+      "due_date": "2026-12-14",
       "due_day": null,
       "status": "scheduled"
     },
@@ -490,10 +501,10 @@
       "target_id": "C01_CH01",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": "D4B08",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q05",
+      "interval_days": 3,
+      "stage": 3,
+      "due_date": "2026-12-14",
       "due_day": null,
       "status": "scheduled"
     },
@@ -502,10 +513,10 @@
       "target_id": "C01_CH02",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": null,
-      "interval_days": 1,
-      "stage": 0,
-      "due_date": "2026-12-11",
+      "last_observation_id": "D5Q04",
+      "interval_days": 3,
+      "stage": 3,
+      "due_date": "2026-12-14",
       "due_day": null,
       "status": "scheduled"
     }
@@ -2230,6 +2241,174 @@
         "repair": null
       },
       "task_score_percent": 83.33
+    },
+    {
+      "observation_id": "D5Q01",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "R03",
+      "target_id": "R03_CH01",
+      "item_signature": "d5-hotel-counter-still-fast-slow-request-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "mou su ko shi yu k ku ri o ne ga i shi ma su；意圖及語塊順序正確，標準分段為 mou sukoshi yukkuri onegaishimasu；隔一個日曆日首次無提示文字提取成功，是否回看及是否滿24小時未知；未呈現音訊、未觀察口說。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D5Q02",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "R01",
+      "target_id": "R01_CH02",
+      "item_signature": "d5-drugstore-unheard-instructions-repeat-request-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "mou ichido o ne ga i shi ma su；標準分段為 mou ichido onegaishimasu；隔一個日曆日首次無提示文字提取成功，是否回看及是否滿24小時未知；未呈現音訊、未觀察口說。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D5Q03",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "N01",
+      "target_id": "N01_CH02",
+      "item_signature": "d5-sweets-shop-daifuku-two-count-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "fu ta tsu；標準分段為 futatsu（ふたつ，兩個）；隔一個日曆日首次無提示文字提取成功，是否回看及是否滿24小時未知；拼音不作發音評估。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D5Q04",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "C01",
+      "target_id": "C01_CH02",
+      "item_signature": "d5-convenience-store-chopsticks-question-reading-mcq",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "選B，正確辨識「お箸、いりますか？」為詢問是否需要筷子；四選一文字辨識，非自由提取；隔一個日曆日，是否回看及是否滿24小時未知；未呈現音訊。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D5Q05",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "C01",
+      "target_id": "C01_CH01",
+      "item_signature": "d5-supermarket-bag-question-reading-mcq",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "選A，正確辨識「袋、いりますか？」為詢問是否需要購物袋；四選一文字辨識，非自由提取；隔一個日曆日，是否回看及是否滿24小時未知；未呈現音訊。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D5Q06",
+      "session_id": "20261211-S01",
+      "date": "2026-12-11",
+      "learning_day_index": 5,
+      "task_id": "N01",
+      "target_id": "N01_CH01",
+      "item_signature": "d5-bakery-pineapple-bun-one-count-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "hi to tsu；標準分段為 hitotsu（ひとつ，一個）；隔一個日曆日首次無提示文字提取成功，是否回看及是否滿24小時未知；拼音不作發音評估。",
+      "event_type": "item"
     }
   ],
   "aggregates": [],
@@ -2300,33 +2479,38 @@
     "d4b-department-matcha-chocolate-two-quiz",
     "d4b-drugstore-repeat-still-fast-quiz",
     "d4b-onigiri-bag-chopsticks-two-turns",
-    "d4b-souvenir-manekineko-two-retry"
+    "d4b-souvenir-manekineko-two-retry",
+    "d5-hotel-counter-still-fast-slow-request-recall",
+    "d5-drugstore-unheard-instructions-repeat-request-recall",
+    "d5-sweets-shop-daifuku-two-count-recall",
+    "d5-convenience-store-chopsticks-question-reading-mcq",
+    "d5-supermarket-bag-question-reading-mcq",
+    "d5-bakery-pineapple-bun-one-count-recall"
   ],
   "milestones": [],
   "burden_reports": [],
   "in_progress": null,
   "next_action": {
-    "task_id": "R03",
+    "task_id": "R02",
     "target_dimension": "text_recall",
-    "activity": "先做12/11到期的重述／放慢情境辨別及一個、兩個數量提取，接著辨識購物袋／筷子問句（不預告答案）；視表現教加熱問句或R03確認理解。",
-    "reason": "R03、R01_CH02、N01兩項、C01兩項12/11到期；同日補強尚未證實跨日保留。",
-    "due_date": "2026-12-11",
+    "activity": "先複習12/12到期的 R02_CH01（これをください）與 R02_CH02（はい、お願いします）文字提取，再依表現進入 C01 加熱問句或 R03 確認理解。",
+    "reason": "Day 5 六題到期複習已完成；RV03、RV04 於12/12到期，應先處理既有R02項目；C01加熱問句及R03確認理解仍未教。",
+    "due_date": "2026-12-12",
     "due_day": null
   },
   "session_notes": {
-    "session_id": "20261210-S02",
-    "date": "2026-12-10",
-    "planned_minutes": 10,
+    "session_id": "20261211-S01",
+    "date": "2026-12-11",
+    "planned_minutes": 5,
     "actual_minutes": null,
-    "self_reported_practice": [
-      "袋、いりますか？：學習者回報完成聆聽及跟念三次；Google 翻譯朗讀入口，未核驗音訊或發音。"
-    ],
+    "self_reported_practice": [],
     "assessment_limitations": [
-      "本次10題首次9題完全正確、1題部分正確，19/20分；補強後10題曾正確。綜合小考3/3（6/6）。各輪與多輪任務分開計。",
-      "中文情境與詞彙支架下的提取題，不代表獨立日文理解；購物袋問句四選一文字辨識成功。",
-      "所有新增日語內容使用外部朗讀入口，未生成獨立音檔；音訊播放及是否回看未核驗；未測純聽力、口說或發音。",
-      "同日追加課程；10分鐘為計畫預算，實際時間未知；提前複習不算隔日保留。",
-      "兩個數量詞首次部分正確後補強，原到期日12/11保留，間隔階段縮短。"
+      "Day 5 六題首次全部完全正確（6/6題，12/12分）；其中四題為羅馬拼音文字自由提取（R03、R01、N01兩項），兩題為日文問句四選一文字辨識（C01）。",
+      "全部活動均為TEXT文字互動；沒有呈現實際音訊或觀察語音，聽力、口說及發音未測。羅馬拼音拼寫只用於文字意圖評估，不作發音判定。",
+      "C01兩題為選擇題辨識，不等於能主動說出日語；本次未完成C01完整獨立購物任務，也未測加熱問句。",
+      "要求學習者不回看教材的情境未經技術核驗；其他題目也未核驗是否回看。日期按本次課程開始日2026-12-11記錄；與前次2026-12-10為一個日曆日，實際間隔是否滿24小時未知。",
+      "本次計畫5分鐘；實際耗時未知。",
+      "R01、R03、N01、C01的文字Can-do維持L3，沒有完整任務及跨日門檻證據可支持升級；所有口語等級維持null。"
     ]
   },
   "session_notes_history": [
@@ -2396,6 +2580,22 @@
         "新增兩個目標提取語塊ひとつ、ふたつ；いくつですか？為對方問句教學曝光，未列已能提取語塊。",
         "所有作答為文字/羅馬拼音；未測聽力、口說、發音或完整獨立購物任務。",
         "計畫5分鐘；實際分鐘未知。保留原先累計30分鐘（未重新推算歷史計畫時間）。"
+      ]
+    },
+    {
+      "session_id": "20261210-S02",
+      "date": "2026-12-10",
+      "planned_minutes": 10,
+      "actual_minutes": null,
+      "self_reported_practice": [
+        "袋、いりますか？：學習者回報完成聆聽及跟念三次；Google 翻譯朗讀入口，未核驗音訊或發音。"
+      ],
+      "assessment_limitations": [
+        "本次10題首次9題完全正確、1題部分正確，19/20分；補強後10題曾正確。綜合小考3/3（6/6）。各輪與多輪任務分開計。",
+        "中文情境與詞彙支架下的提取題，不代表獨立日文理解；購物袋問句四選一文字辨識成功。",
+        "所有新增日語內容使用外部朗讀入口，未生成獨立音檔；音訊播放及是否回看未核驗；未測純聽力、口說或發音。",
+        "同日追加課程；10分鐘為計畫預算，實際時間未知；提前複習不算隔日保留。",
+        "兩個數量詞首次部分正確後補強，原到期日12/11保留，間隔階段縮短。"
       ]
     }
   ]
