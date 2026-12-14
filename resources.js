@@ -1,6 +1,7 @@
 'use strict';
 (() => {
-    const links = [...document.querySelectorAll('a[data-resource]')];
+    const progress = $('progress-download'), guide = $('guide-download');
+    let downloadSource = null;
     const set = (a, status, msg) => {
         a.dataset.state = status;
         document.querySelectorAll('[data-resource-status]').forEach(el => {
@@ -10,6 +11,18 @@
             }
         });
     };
+    function syncProgressDownload() {
+        if (loadedProgress === downloadSource)
+            return;
+        downloadSource = loadedProgress;
+        if (progress.hasAttribute('href'))
+            URL.revokeObjectURL(progress.href);
+        progress.href = URL.createObjectURL(downloadSource.blob);
+        progress.download = downloadSource.name;
+        progress.removeAttribute('aria-disabled');
+        $('progress-download-name').textContent = downloadSource.name;
+        set(progress, 'ready', '目前載入 · Rev. ' + state.revision);
+    }
     async function check(a) {
         if (location.protocol === 'file:') {
             set(a, 'unknown', '本機檔案模式，請確認檔案存在');
@@ -25,21 +38,19 @@
             return 'unknown';
         }
     }
-    document.addEventListener('mvj-resources-open', () => links.forEach(check));
-    for (const a of links)
-        a.addEventListener('click', async (e) => {
-            if (a.dataset.state !== 'missing')
-                return;
-            e.preventDefault();
-            const status = await check(a);
-            if (status === 'ready') {
-                a.click();
-            }
-            else if (status === 'missing') {
-                set(a, 'missing', '請將檔案放入網站根目錄後再下載');
-            }
-            else {
-                set(a, 'unknown', '無法確認狀態，請檢查檔案位置後再試');
-            }
-        });
+    document.addEventListener('mvj-data', syncProgressDownload);
+    syncProgressDownload();
+    document.addEventListener('mvj-resources-open', () => check(guide));
+    guide.addEventListener('click', async (e) => {
+        if (guide.dataset.state !== 'missing')
+            return;
+        e.preventDefault();
+        const status = await check(guide);
+        if (status === 'ready')
+            guide.click();
+        else if (status === 'missing')
+            set(guide, 'missing', '請將檔案放入網站根目錄後再下載');
+        else
+            set(guide, 'unknown', '無法確認狀態，請檢查檔案位置後再試');
+    });
 })();

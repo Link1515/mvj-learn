@@ -1,6 +1,6 @@
 'use strict';
 // Data source selection, refresh and rendering coordination.
-let sourceMode = location.protocol === 'file:' ? 'manual' : 'server', manualFile = null, busy = false;
+let loadedProgress = null, loadRequest = 0;
 function sourceStatus(text, warn = false) {
     $('source').innerHTML = `<span class="dot ${warn ? 'warn' : ''}"></span>${text}`;
 }
@@ -11,12 +11,9 @@ function showError(msg) {
 function clearError() {
     $('error').classList.add('hidden');
 }
-function accept(raw, name, file = null) {
+function accept(raw, blob, name, kind) {
     const parsed = parse(raw);
-    if (file) {
-        manualFile = file;
-        sourceMode = 'manual';
-    }
+    loadedProgress = { name, blob, kind };
     state = parsed;
     today = getToday();
     obsPage = 0;
@@ -25,26 +22,23 @@ function accept(raw, name, file = null) {
     renderAll();
 }
 async function refresh() {
-    if (busy)
+    if (location.protocol === 'file:') {
+        sourceStatus('本機檔案模式：請選擇進度檔。', true);
         return;
-    busy = true;
+    }
+    const request = ++loadRequest;
     try {
-        if (sourceMode === 'manual' && manualFile) {
-            accept(await manualFile.text(), manualFile.name);
-        }
-        else if (location.protocol === 'file:') {
-            sourceStatus('本機檔案模式：請選擇進度檔，或以 start.bat 啟動。', true);
-            if (!state)
-                renderAll();
-        }
-        else {
-            let r = await fetch('./mvj-progress.md', { cache: 'no-store' });
-            if (!r.ok)
-                throw Error(r.status === 404 ? '尚未放入 mvj-progress.md' : '進度檔讀取失敗（HTTP ' + r.status + '）');
-            accept(await r.text(), 'mvj-progress.md');
-        }
+        const r = await fetch('./mvj-progress.md', { cache: 'no-store' });
+        if (!r.ok)
+            throw Error(r.status === 404 ? '尚未放入 mvj-progress.md' : '進度檔讀取失敗（HTTP ' + r.status + '）');
+        const blob = await r.blob();
+        const raw = await blob.text();
+        if (request === loadRequest)
+            accept(raw, blob, 'mvj-progress.md', 'server');
     }
     catch (e) {
+        if (request !== loadRequest)
+            return;
         sourceStatus(E(e.message) + ' · 尚未更新', true);
         if (state)
             showError(e.message + '。保留上一次成功載入的資料。');
@@ -54,17 +48,12 @@ async function refresh() {
                 showError(e.message);
         }
     }
-    finally {
-        busy = false;
-    }
 }
 function reloadSource() {
     if (location.protocol === 'file:')
         $('file').click();
-    else {
-        sourceMode = 'server';
+    else
         refresh();
-    }
 }
 $('choose').onclick = () => $('file').click();
 $('reload').onclick = reloadSource;
@@ -74,15 +63,16 @@ $('file').onchange = async (e) => {
     const f = e.target.files[0];
     if (!f)
         return;
+    const request = ++loadRequest;
+    e.target.value = '';
     try {
         const raw = await f.text();
-        accept(raw, f.name, f);
+        if (request === loadRequest)
+            accept(raw, f, f.name, 'manual');
     }
     catch (err) {
-        showError(err.message + '。原有資料未變更。');
-    }
-    finally {
-        e.target.value = '';
+        if (request === loadRequest)
+            showError(err.message + '。原有資料未變更。');
     }
 };
 function renderAll() {

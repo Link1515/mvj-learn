@@ -2638,6 +2638,12 @@ button:not(:disabled):hover {
   min-width: 0;
 }
 
+.resource-instructions {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .resource-dialog-body .resource-list {
   box-shadow: none;
 }
@@ -2841,6 +2847,86 @@ button:disabled {
   margin: 24px 0 30px;
 }
 
+.adventure-section:has(+ .adventure-results:not([hidden])) {
+  margin-bottom: 8px;
+}
+
+.adventure-results {
+  margin-bottom: 30px;
+  padding: 16px clamp(14px, 3vw, 22px);
+  border: 1px solid #536b7a;
+  border-left: 4px solid var(--pixel-gold);
+  background: #172436;
+}
+
+.adventure-results-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.adventure-results-heading h2 {
+  margin: 0;
+  color: var(--pixel-gold);
+  font-size: 18px;
+}
+
+.adventure-results-heading small, .adventure-results-empty {
+  color: var(--muted);
+}
+
+.adventure-results-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+}
+
+.adventure-results-list li::marker {
+  color: var(--accent);
+}
+
+.adventure-results-empty {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+.adventure-rewards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #536b7a;
+  font-size: 13px;
+}
+
+.adventure-rewards small {
+  color: var(--muted);
+}
+
+.adventure-rewards strong {
+  color: var(--pixel-gold);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .adventure-rewards-unlocked {
+    animation: adventure-reward-appear .32s ease-out both;
+  }
+
+  @keyframes adventure-reward-appear {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+}
+
 .adventure-hud {
   display: grid;
   grid-template-columns: 76px minmax(0,1fr) minmax(130px,185px);
@@ -3035,12 +3121,8 @@ button:disabled {
   opacity: .75;
 }
 
-.region-index {
-  position: absolute;
-  top: 9px;
-  right: 10px;
-  color: var(--muted);
-  font: 11px var(--pixel-font);
+.world-node.region-next {
+  border-color: var(--pixel-gold);
 }
 
 .region-art {
@@ -3143,6 +3225,19 @@ button:disabled {
 .game-badge.locked .game-medal {
   opacity: .58;
   filter: saturate(.35);
+}
+
+.badge-progress {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  width: min(100%, 9rem);
+}
+
+.badge-progress progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--accent);
 }
 
 .game-badge .rarity {
