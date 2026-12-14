@@ -2798,6 +2798,7 @@ button:disabled {
 .skill-tiles button.tile {
   width: 100%;
   height: 42px;
+  max-height: none;
   max-width: 88px;
   min-width: 0;
   aspect-ratio: auto;
