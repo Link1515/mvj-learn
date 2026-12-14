@@ -1,6 +1,6 @@
 'use strict';
 // Data source selection, refresh and rendering coordination.
-let loadedProgress = null, loadRequest = 0;
+let loadedProgress = null, loadRequest = 0, loadPending = true;
 function sourceStatus(text, warn = false) {
     $('source').innerHTML = `<span class="dot ${warn ? 'warn' : ''}"></span>${text}`;
 }
@@ -11,22 +11,36 @@ function showError(msg) {
 function clearError() {
     $('error').classList.add('hidden');
 }
+function beginLoad() {
+    const request = ++loadRequest;
+    loadPending = true;
+    clearError();
+    $('welcome').classList.add('hidden');
+    if (!state)
+        sourceStatus('正在讀取進度檔…');
+    return request;
+}
+function finishLoad(request) {
+    if (request !== loadRequest)
+        return;
+    loadPending = false;
+    renderAll();
+}
 function accept(raw, blob, name, kind) {
     const parsed = parse(raw);
     loadedProgress = { name, blob, kind };
     state = parsed;
     today = getToday();
     obsPage = 0;
-    clearError();
     sourceStatus(`<strong>${E(name)}</strong> · Revision ${E(state.revision)} · 最後學習 ${E(dateFmt(state.calendar?.last_session_date))}`);
-    renderAll();
 }
 async function refresh() {
     if (location.protocol === 'file:') {
         sourceStatus('本機檔案模式：請選擇進度檔。', true);
+        finishLoad(loadRequest);
         return;
     }
-    const request = ++loadRequest;
+    const request = beginLoad();
     try {
         const r = await fetch('./mvj-progress.md', { cache: 'no-store' });
         if (!r.ok)
@@ -42,11 +56,11 @@ async function refresh() {
         sourceStatus(E(e.message) + ' · 尚未更新', true);
         if (state)
             showError(e.message + '。保留上一次成功載入的資料。');
-        else {
-            renderAll();
-            if (!e.message.startsWith('尚未放入'))
-                showError(e.message);
-        }
+        else if (!e.message.startsWith('尚未放入'))
+            showError(e.message);
+    }
+    finally {
+        finishLoad(request);
     }
 }
 function reloadSource() {
@@ -63,7 +77,7 @@ $('file').onchange = async (e) => {
     const f = e.target.files[0];
     if (!f)
         return;
-    const request = ++loadRequest;
+    const request = beginLoad();
     e.target.value = '';
     try {
         const raw = await f.text();
@@ -71,14 +85,22 @@ $('file').onchange = async (e) => {
             accept(raw, f, f.name, 'manual');
     }
     catch (err) {
-        if (request === loadRequest)
-            showError(err.message + '。原有資料未變更。');
+        if (request !== loadRequest)
+            return;
+        if (!state)
+            sourceStatus(E(err.message), true);
+        showError(state ? err.message + ' 保留上一次成功載入的資料。' : err.message);
+    }
+    finally {
+        finishLoad(request);
     }
 };
 function renderAll() {
     today = getToday();
-    $('welcome').classList.toggle('hidden', !!state);
+    $('welcome').classList.toggle('hidden', loadPending || !!state);
     document.querySelectorAll('[data-requires-state]').forEach(el => el.disabled = !state);
+    if (loadPending && !state)
+        return;
     if (state) {
         populateSelect('obs-mode', [...new Set(observations().map(o => o.mode || 'unknown'))], '全部媒介', label);
         populateSelect('obs-date', [...new Set(observations().map(o => o.date || 'unknown'))].sort().reverse(), '全部日期', v => v === 'unknown' ? '日期未知' : v);
