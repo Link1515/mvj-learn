@@ -6,7 +6,6 @@ const GAME_TITLES = ['旅のはじまり', '学びの旅人', 'ことばの探�
 const REGIONS = { R: ['起點之村', 'gate'], N: ['數字市集', 'coin'], F: ['美食街', 'bowl'], C: ['商店街', 'shop'], T: ['鐵道之城', 'train'], H: ['旅人宿屋', 'house'], B: ['預約廣場', 'book'], A: ['天空港', 'plane'], E: ['守護站', 'shield'], S: ['交流茶屋', 'chat'], X: ['旅途終章', 'flag'] };
 const PIXELS = { gate: 'M1 2H15V5H1ZM3 6H13V8H3ZM4 5H6V15H4ZM10 5H12V15H10Z', coin: 'M5 1H11V3H14V13H11V15H5V13H2V3H5ZM7 4V12H9V4Z', bowl: 'M2 7H14V11H12V13H4V11H2ZM4 14H12V15H4ZM5 1H6V5H5ZM9 0H10V5H9Z', shop: 'M2 2H14V5H15V8H13V15H3V8H1V5H2ZM5 9V13H8V9ZM10 9V13H12V9Z', train: 'M3 1H13V3H14V12H12V14H10V12H6V14H4V12H2V3H3ZM4 4V8H12V4ZM4 9V11H6V9ZM10 9V11H12V9Z', house: 'M7 1H9V3H11V5H13V7H15V9H13V15H3V9H1V7H3V5H5V3H7ZM7 10V15H10V10Z', book: 'M1 2H7V4H9V2H15V13H9V15H7V13H1ZM3 5V10H6V5ZM10 5V10H13V5Z', plane: 'M7 1H9V6H12V8H15V10H9V13H12V15H4V13H7V10H1V8H4V6H7Z', shield: 'M2 1H14V10H12V13H10V15H6V13H4V10H2ZM7 4V7H4V9H7V12H9V9H12V7H9V4Z', chat: 'M1 2H15V12H7V14H5V16H3V12H1ZM4 6V8H6V6ZM7 6V8H9V6ZM10 6V8H12V6Z', flag: 'M2 1H4V15H2ZM5 2H14V4H12V6H14V8H5Z', star: 'M7 1H9V5H14V7H11V9H12V14H9V12H7V14H4V9H5V7H2V5H7Z', sword: 'M13 1H15V3H13V5H11V7H9V9H7V11H9V13H7V11H5V13H3V15H1V13H3V11H5V9H3V7H5V9H7V7H9V5H11V3H13Z', leaf: 'M9 1H15V7H13V10H10V12H6V14H2V12H4V7H6V4H9ZM7 10H9V8H11V6H13V4H11V6H9V8H7Z', sound: 'M1 6H4V4H6V2H8V14H6V12H4V10H1ZM10 5H12V11H10ZM13 2H15V14H13Z' };
 const px = (kind, cls = '') => `<svg class="${cls}" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="${PIXELS[kind] || PIXELS.star}"/></svg>`;
-const reviewBadgeTargets = [1, 5, 10];
 const firstUnassistedSuccess = o => isItem(o) && o.first_score === 2 && o.hint_level === 0;
 const adventureLevel = xp => 1 + Math.floor(xp / 100);
 function longReviewEntries(s) {
@@ -27,26 +26,6 @@ function gameProgress(s) {
     const xp = entries.reduce((sum, x) => sum + x.xp, 0), lv = adventureLevel(xp);
     return { entries, xp, lv, step: xp % 100, title: GAME_TITLES[Math.min(4, Math.floor((lv - 1) / 3))] };
 }
-function gameBadges(s, g) {
-    const obs = arr(s?.observations), best = n => g.entries.filter(e => e.highest >= n).length;
-    const count = (pred) => obs.filter(pred).length;
-    const longReviews = new Set(longReviewEntries(s).map(r => r.target_id)).size;
-    return [
-        ['first', 'はじめの一歩', '第一步', 'leaf', 'common', count(o => isItem(o) && scored(o) || isTask(o) && complete(o)), 1, '完成一筆有效評估'],
-        ['understand', 'わかった！', '理解之光', 'star', 'common', best(2), 1, '任一文字／語音 Can-do 歷史達 L2 以上'],
-        ['express', '伝えたい', '表達之劍', 'sword', 'rare', best(3), 1, '任一文字／語音 Can-do 歷史達 L3 以上'],
-        ['independent', 'ひとりでできる', '獨立冒險者', 'flag', 'epic', best(4), 1, '任一文字／語音 Can-do 歷史達 L4 以上'],
-        ['transfer', '新しい世界', '陌生世界', 'plane', 'legendary', best(5), 1, '任一文字／語音 Can-do 歷史達 L5'],
-        ['repair', 'もう一度', '修復守護者', 'shield', 'rare', count(o => o.repair_opportunity === true && o.repair_success === true), 1, '一次有效的溝通修復（依家教紀錄）'],
-        ['retain', '忘れない', '記憶之石', 'coin', 'epic', count(o => firstUnassistedSuccess(o) && Number.isFinite(o.retention_delay_days) && o.retention_delay_days > 0 && o.retention_contaminated === false), 1, '一次未污染的延遲首次無提示成功'],
-        ['voice', '声の一歩', '聲音之門', 'sound', 'rare', count(o => firstUnassistedSuccess(o) && o.mode === 'VOICE' && o.dimension === 'oral_recall' && o.speech_observed === true), 1, '一次經確認的真實口語無提示提取成功'],
-        ...reviewBadgeTargets.map((target, i) => [
-            'review-' + target, '復習の旅', '複習旅人 ' + ['I', 'II', 'III'][i],
-            'book', ['common', 'rare', 'epic'][i], longReviews, target,
-            `${target} 個不同語塊排入 7 天以上複習間隔`
-        ])
-    ].map(([id, jp, name, icon, rarity, n, target, condition]) => ({ id, jp, name, icon, rarity, n, target, condition, earned: n >= target }));
-}
 const rarityLabel = { common: 'COMMON', rare: 'RARE', epic: 'EPIC', legendary: 'LEGENDARY' };
 function gameMedal(b) {
     return `<span class="game-medal ${b.rarity}" aria-hidden="true"><span>${px(b.icon)}</span></span>`;
@@ -54,7 +33,7 @@ function gameMedal(b) {
 function renderGame() {
     const g = gameProgress(state), badges = gameBadges(state, g), earned = badges.filter(b => b.earned);
     renderAdventureHud(g, badges, earned);
-    renderAdventureResults(g, earned);
+    renderAdventureResults(g, badges, earned);
     renderQuestBoard();
     renderWorldMap(g);
     renderGameCollection(badges, earned);
@@ -63,7 +42,7 @@ function renderGame() {
 const adventureSnapshots = new Map();
 const observationAnchor = o => JSON.stringify([o.observation_id, o.session_id, o.date, o.item_signature]);
 
-function compareAdventure(g, earned) {
+function compareAdventure(g, badges, earned) {
     const key = 'hibi-adventure-v1:' + location.pathname + ':' + loadedProgress.kind;
     let previous = adventureSnapshots.get(key);
     if (!previous) {
@@ -84,6 +63,7 @@ function compareAdventure(g, earned) {
         anchor: last && observationAnchor(last),
         xp: g.xp,
         skills: Object.fromEntries(g.entries.map(e => [e.id + ':' + e.mode, e.xp])),
+        badgeCatalog: badges.map(b => b.id),
         badges: earned.map(b => b.id)
     };
     adventureSnapshots.set(key, current);
@@ -97,13 +77,13 @@ function compareAdventure(g, earned) {
         record(previous.skills) && Array.isArray(previous.badges) ? previous : null;
 }
 
-function renderAdventureResults(g, earned) {
+function renderAdventureResults(g, badges, earned) {
     const panel = $('adventure-results');
     if (!state) {
         panel.hidden = true;
         return;
     }
-    const before = compareAdventure(g, earned);
+    const before = compareAdventure(g, badges, earned);
     const obs = observations(), last = obs.at(-1);
     const date = obs.map(o => o.date).filter(validDate).sort().at(-1);
     const recent = date ? obs.filter(o => o.date === date) :
@@ -123,7 +103,8 @@ function renderAdventureResults(g, earned) {
     ].filter(Boolean);
     const xp = before ? g.xp - before.xp : 0;
     const levelUp = before && g.lv > adventureLevel(before.xp);
-    const unlocked = before ? earned.filter(b => !before.badges.includes(b.id)) : [];
+    const unlocked = before ? earned.filter(b => !before.badges.includes(b.id) &&
+        (Array.isArray(before.badgeCatalog) ? before.badgeCatalog.includes(b.id) : b.group === 'foundation')) : [];
     const improved = before ? g.entries.filter(e => e.xp > (before.skills[e.id + ':' + e.mode] ?? 0)) : [];
 
     panel.hidden = false;
@@ -167,19 +148,35 @@ function renderWorldMap(g) {
         <p class="hint">可自由探索各區。可獨立完成的任務依目前文字或語音達 L4 以上計算。</p>`;
 }
 
+function renderGameBadge(b) {
+    const progress = Math.min(b.n, b.target);
+    return `<article class="game-badge ${b.earned ? 'earned' : 'locked'} ${b.rarity}">${gameMedal(b)}
+        <span class="rarity">${rarityLabel[b.rarity]}</span><h3>${E(b.name)}</h3><small lang="ja">${E(b.jp)}</small><p>${E(b.condition)}</p>
+        ${state && b.unit ? `<div class="badge-progress">
+            <progress value="${progress}" max="${b.target}" aria-label="${E(b.name)}進度"></progress>
+            <small>${progress} / ${b.target} ${E(b.unit)}</small></div>` : ''}
+        <span class="badge-status">${!state ? '待載入' : b.earned ? '✓ 已解鎖' : '◇ 尚未解鎖'}</span>
+    </article>`;
+}
+
 function renderGameCollection(badges, earned) {
     const next = badges.find(b => b.id.startsWith('review-') && !b.earned) || badges.find(b => !b.earned);
-    $('game-badges').innerHTML = `<div class="collection-summary"><div><h2>${state ? earned.length + ' / ' + badges.length : '—'} 枚冒險徽章</h2></div>
+    const panel = $('game-badges');
+    const expanded = new Map([...panel.querySelectorAll('[data-badge-group]')].map(el => [el.dataset.badgeGroup, el.open]));
+    const groups = Object.entries(BADGE_GROUPS).map(([group, title]) => {
+        const cards = badges.filter(b => b.group === group);
+        const total = state ? `${cards.filter(b => b.earned).length} / ${cards.length} 枚` : `${cards.length} 枚`;
+        const open = expanded.get(group) ?? (group === 'foundation');
+        return `<details class="game-badge-group" data-badge-group="${group}"${open ? ' open' : ''}>
+            <summary>${E(title)} <small>${total}</small></summary>
+            <div class="game-badge-grid">${cards.map(renderGameBadge).join('')}</div>
+        </details>`;
+    });
+    panel.innerHTML = `<div class="collection-summary"><div><h2>${state ? earned.length + ' / ' + badges.length : badges.length} 枚冒險徽章</h2></div>
         <div>${!state ? '<small>載入進度後查看收藏</small>' : next ?
-        `<small>下一個收藏</small><strong>${E(next.name)}</strong>${next.target > 1 ? `<small>還差 ${next.target - next.n} 個語塊</small>` : ''}` :
+        `<small>下一個收藏</small><strong>${E(next.name)}</strong>${next.unit ? `<small>還差 ${next.target - next.n} ${E(next.unit)}</small>` : ''}` :
         '<strong>收藏已齊全</strong>'}</div></div>
-        <div class="game-badge-grid">${badges.map(b => `<article class="game-badge ${b.earned ? 'earned' : 'locked'} ${b.rarity}">${gameMedal(b)}
-            <span class="rarity">${rarityLabel[b.rarity]}</span><h3>${E(b.name)}</h3><small lang="ja">${E(b.jp)}</small><p>${E(b.condition)}</p>
-            ${state && b.id.startsWith('review-') ? `<div class="badge-progress">
-                <progress value="${Math.min(b.n, b.target)}" max="${b.target}" aria-label="${E(b.name)}進度"></progress>
-                <small>${Math.min(b.n, b.target)} / ${b.target} 個語塊</small></div>` : ''}
-            <span class="badge-status">${!state ? '待載入' : b.earned ? '✓ 已解鎖' : '◇ 尚未解鎖'}</span>
-        </article>`).join('')}</div>
+        ${groups.join('')}
         <p class="hint">收藏依目前載入的練習證據與複習排程計算。排程調整後，複習徽章會重新計算。</p>
         <details class="game-rules"><summary>冒險經驗計算規則</summary><p>每個指南內 Can-do 任務的文字與語音，分別取已記錄的目前／歷史最高等級。L0＝0、L1＝10、L2＝25、L3＝50、L4＝90、L5＝140 XP；只取最高一檔，不逐筆或逐級重複領取。每 100 XP 提升一個冒險等級。資料更正後會重新計算。</p></details>`;
 }

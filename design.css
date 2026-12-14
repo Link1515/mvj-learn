@@ -3196,6 +3196,27 @@ button:disabled {
   display: block;
 }
 
+.game-badge-group {
+  margin-bottom: 12px;
+}
+
+.game-badge-group > summary {
+  padding: 10px 14px;
+  border: 2px solid #45556c;
+  background: #1b2435;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.game-badge-group > summary small {
+  margin-inline-start: 8px;
+  color: var(--muted);
+}
+
+.game-badge-group > .game-badge-grid {
+  margin-top: 12px;
+}
+
 .game-badge-grid {
   display: grid;
   grid-template-columns: repeat(4,minmax(0,1fr));
