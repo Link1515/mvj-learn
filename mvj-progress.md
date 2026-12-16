@@ -3,7 +3,7 @@
 ```json
 {
   "schema_version": "1.0",
-  "revision": 44,
+  "revision": 45,
   "profile": {
     "goal": "Japan travel communication",
     "native_language": "zh-Hant",
@@ -16,13 +16,13 @@
   },
   "calendar": {
     "start_date": "2026-12-07",
-    "last_session_date": "2026-12-15",
+    "last_session_date": "2026-12-16",
     "date_confidence": "known",
-    "learning_day_index": 9
+    "learning_day_index": 10
   },
   "totals": {
-    "sessions": 12,
-    "planned_minutes": 80,
+    "sessions": 13,
+    "planned_minutes": 85,
     "known_actual_minutes": 0,
     "sessions_with_known_actual_minutes": 0,
     "active_dates": [
@@ -34,7 +34,8 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ]
   },
   "task_states": {
@@ -198,9 +199,10 @@
         "D7Q04",
         "D8Q01",
         "D9B01",
-        "D9B09"
+        "D9B09",
+        "D10Q06"
       ],
-      "last_assessed_date": "2026-12-15",
+      "last_assessed_date": "2026-12-16",
       "weaknesses": [
         "當日新語句無提示文字提取成功，尚未測跨日保留。",
         "有中文情境引導完成兩種修復請求；未證實理解重述內容或有效恢復溝通。",
@@ -210,7 +212,8 @@
         "Day 6：放慢請求句在飯店櫃檯新情境首次無提示文字提取2分；屬提前練習，保留原RV06的12/14到期日。",
         "Day 7：これですか？於12/13首次有效無提示文字提取2/2；前一日曾曝光答案，未核驗是否回看及是否滿24小時；RV11下次排12/16；尚未評估聽力、口說、對方重述理解及完整修復。",
         "Day 8：首次無教學提示2/2；回答：mou su ko shi yu k ku ri o ne ga i shi ma su。距原排程觀察D5Q01為3個日曆日；未核驗回看、實際間隔時數。12/12另曾提前練習（D6Q06），距該次2個日曆日；不視為嚴格72小時保留測驗。羅馬拼音文字提取，未評估口說或發音。 下次12/21；未新增完整獨立任務，文字Can-do等級維持L3。",
-        "Day9追加：相關舊語句提前文字提取成功；保留原排程，未新增跨日或口語能力證據。"
+        "Day9追加：相關舊語句提前文字提取成功；保留原排程，未新增跨日或口語能力證據。",
+        "Day 10：商品確認句距上次排程觀察3個日曆日，首次自由文字提取2/2；RV11下次12/23。未確認回看或滿72小時，未新增完整修復任務，維持L3。"
       ]
     },
     "N01": {
@@ -292,16 +295,18 @@
         "D6BT01",
         "D7Q03",
         "D8Q04",
-        "D8Q05"
+        "D8Q05",
+        "D10Q07"
       ],
-      "last_assessed_date": "2026-12-14",
+      "last_assessed_date": "2026-12-16",
       "weaknesses": [
         "熟悉購物袋問句曾四選一辨識正確；選擇題不等於自由提取。",
         "Day 6：便當加熱接受及筷子拒絕兩個回應語塊首次文字提取皆2/2；中文情境明示需求，兩輪互動列assisted，不代表獨立理解店員問句或完成完整購物任務。",
         "Day 7：温めますか？於12/13文字四選一首次辨識2/2；前一日已曝光日文及中文意思，不代表聽力、自由提取或獨立購物任務。RV12下次排12/16。",
         "購物袋與筷子問句已有文字辨識證據；加熱問句新增一次四選一文字辨識正確；仍未測自由提取、聽力、口說、發音及完整獨立購物任務。",
         "Day 8：首次無教學提示2/2；回答：C. 需要購物袋嗎？。距原排程觀察D5Q05為3個日曆日；未核驗回看、實際間隔時數。四選一文字辨識；有外部朗讀入口，可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。 下次12/21；未新增完整獨立任務，文字Can-do等級維持L3。",
-        "Day 8：首次無教學提示2/2；回答：B. 需要筷子嗎？。距原排程觀察D5Q04為3個日曆日；未核驗回看、實際間隔時數。四選一文字辨識；有外部朗讀入口，可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。 下次12/21；未新增完整獨立任務，文字Can-do等級維持L3。"
+        "Day 8：首次無教學提示2/2；回答：B. 需要筷子嗎？。距原排程觀察D5Q04為3個日曆日；未核驗回看、實際間隔時數。四選一文字辨識；有外部朗讀入口，可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。 下次12/21；未新增完整獨立任務，文字Can-do等級維持L3。",
+        "Day 10：加熱問句距上次排程觀察3個日曆日，首次四選一文字辨識2/2，含假名及羅馬拼音；RV12下次12/23。未確認回看或滿72小時，未測純聽力或完整獨立購物任務，維持L3。"
       ]
     },
     "N02": {
@@ -334,15 +339,19 @@
         "D9Q03",
         "D9Q04",
         "D9Q05",
-        "D9T01"
+        "D9T01",
+        "D10Q03",
+        "D10Q04",
+        "D10Q05"
       ],
-      "last_assessed_date": "2026-12-15",
+      "last_assessed_date": "2026-12-16",
       "weaknesses": [
         "問價句即時理解及當日無提示提取成功；尚未測跨日保留。",
         "500円です。僅教學曝光，未評估日圓金額辨識；未教其他價格。",
         "中文情境引導下完成問價及購買意願表達，未證實完整獨立任務。",
         "未測純聽力、口說及發音。",
-        "Day 9：問價隔日首次文字提取2/2；三個價格首次文字辨識6/6；三輪購物情境達成，含中文引導及部分羅馬拼音刺激；未達L4獨立跨日任務門檻。"
+        "Day 9：問價隔日首次文字提取2/2；三個價格首次文字辨識6/6；三輪購物情境達成，含中文引導及部分羅馬拼音刺激；未達L4獨立跨日任務門檻。",
+        "Day 10：三個價格隔一日曆日首次四選一文字辨識6/6，含假名及羅馬拼音支架；RV14–16下次12/19。未測純聽力或獨立結帳任務，維持L3。"
       ]
     },
     "R04": {
@@ -371,12 +380,15 @@
         "D9B06",
         "D9B07",
         "D9B08",
-        "D9BT01"
+        "D9BT01",
+        "D10Q01",
+        "D10Q02"
       ],
-      "last_assessed_date": "2026-12-15",
+      "last_assessed_date": "2026-12-16",
       "weaknesses": [
         "當日兩個新句單獨提取及組合正確，小考再次正確；未測跨日保留。",
-        "中文情境支架下成功恢復模擬溝通；尚未獨立完整評估、未測聽力口說發音。"
+        "中文情境支架下成功恢復模擬溝通；尚未獨立完整評估、未測聽力口說發音。",
+        "Day 10：兩句隔一日曆日首次自由文字提取4/4，暫有文字保留證據；RV17–18下次12/19。未測完整獨立修復、實際口說及聽力，維持L3。"
       ]
     }
   },
@@ -617,7 +629,7 @@
       ],
       "status_by_dimension": {
         "reading": "unknown",
-        "text_recall": "independent",
+        "text_recall": "retained",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
       }
@@ -631,7 +643,7 @@
       ],
       "status_by_dimension": {
         "reading": "unknown",
-        "text_recall": "independent",
+        "text_recall": "retained",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
       }
@@ -763,10 +775,10 @@
       "target_id": "R03_CH02",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D7Q04",
-      "interval_days": 3,
-      "stage": 2,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q06",
+      "interval_days": 7,
+      "stage": 4,
+      "due_date": "2026-12-23",
       "due_day": null,
       "status": "scheduled"
     },
@@ -775,10 +787,10 @@
       "target_id": "C01_CH03",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": "D7Q03",
-      "interval_days": 3,
-      "stage": 2,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q07",
+      "interval_days": 7,
+      "stage": 4,
+      "due_date": "2026-12-23",
       "due_day": null,
       "status": "scheduled"
     },
@@ -799,10 +811,10 @@
       "target_id": "N02_CH02",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": "D9Q03",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q03",
+      "interval_days": 3,
+      "stage": 2,
+      "due_date": "2026-12-19",
       "due_day": null,
       "status": "scheduled"
     },
@@ -811,10 +823,10 @@
       "target_id": "N02_CH03",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": "D9Q04",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q04",
+      "interval_days": 3,
+      "stage": 2,
+      "due_date": "2026-12-19",
       "due_day": null,
       "status": "scheduled"
     },
@@ -823,10 +835,10 @@
       "target_id": "N02_CH04",
       "dimension": "reading",
       "mode": "TEXT",
-      "last_observation_id": "D9Q02",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q05",
+      "interval_days": 3,
+      "stage": 2,
+      "due_date": "2026-12-19",
       "due_day": null,
       "status": "scheduled"
     },
@@ -835,10 +847,10 @@
       "target_id": "R04_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D9B08",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q01",
+      "interval_days": 3,
+      "stage": 2,
+      "due_date": "2026-12-19",
       "due_day": null,
       "status": "scheduled"
     },
@@ -847,10 +859,10 @@
       "target_id": "R04_CH02",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D9B07",
-      "interval_days": 1,
-      "stage": 1,
-      "due_date": "2026-12-16",
+      "last_observation_id": "D10Q02",
+      "interval_days": 3,
+      "stage": 2,
+      "due_date": "2026-12-19",
       "due_day": null,
       "status": "scheduled"
     }
@@ -4007,6 +4019,202 @@
       },
       "task_score_percent": 80,
       "notes": "三輪提出重述、表達不理解及要求書寫、拒絕購買。模擬恢復溝通；題面明示障礙、改用文字、金額與拒絕意圖，保守列assisted；關鍵資訊分數指使用明示資訊完成情境，不代表獨立辨識日文價格。未測口語或聽力。"
+    },
+    {
+      "observation_id": "D10Q01",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "R04",
+      "target_id": "R04_CH01",
+      "item_signature": "d10-station-two-explanations-not-understand-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：yo ku wa ka ri ma se n。距D9B08為1個日曆日；未核驗是否回看及實際間隔時數。中文情境指令、羅馬拼音自由提取；作答前未提供目標句，作答後提供外部朗讀入口，未確認播放；未測口說或發音。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q02",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "R04",
+      "target_id": "R04_CH02",
+      "item_signature": "d10-hotel-checkin-write-request-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：ka i te mo ra e ma su ka。距D9B07為1個日曆日；未核驗是否回看及實際間隔時數。中文情境指令、羅馬拼音自由提取；作答前未提供目標句，作答後提供外部朗讀入口，未確認播放；未測口說或發音。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q03",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "N02",
+      "target_id": "N02_CH02",
+      "item_signature": "d10-souvenir-lucky-cat-gohyaku-en-four-choice",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：C. 500 日圓。距D9Q03為1個日曆日；未核驗是否回看及實際間隔時數。四選一文字辨識，假名及羅馬拼音可見；外部朗讀入口可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q04",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "N02",
+      "target_id": "N02_CH03",
+      "item_signature": "d10-convenience-drink-hyaku-en-four-choice",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：D. 100 日圓。距D9Q04為1個日曆日；未核驗是否回看及實際間隔時數。四選一文字辨識，假名及羅馬拼音可見；外部朗讀入口可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q05",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "N02",
+      "target_id": "N02_CH04",
+      "item_signature": "d10-matcha-cookie-sen-en-four-choice",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：C. 1,000 日圓。距D9Q02為1個日曆日；未核驗是否回看及實際間隔時數。四選一文字辨識，假名及羅馬拼音可見；外部朗讀入口可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q06",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "R03",
+      "target_id": "R03_CH02",
+      "item_signature": "d10-drugstore-lotion-item-confirm-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "variant",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": null,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 3,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：ko re de su ka。距D7Q04為3個日曆日；未核驗是否回看及實際間隔時數。中文情境指令、羅馬拼音自由提取；作答前未提供目標句，作答後提供外部朗讀入口，未確認播放；未測口說或發音。",
+      "event_type": "item"
+    },
+    {
+      "observation_id": "D10Q07",
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "learning_day_index": 10,
+      "task_id": "C01",
+      "target_id": "C01_CH03",
+      "item_signature": "d10-convenience-bento-heating-four-choice",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 3,
+      "retention_contaminated": null,
+      "notes": "首次無教學提示2/2；回答：B. 要幫您加熱嗎？。距D7Q03為3個日曆日；未核驗是否回看及實際間隔時數。四選一文字辨識，假名及羅馬拼音可見；外部朗讀入口可能顯示翻譯，未確認是否使用或播放；不計純聽力或自由提取。",
+      "event_type": "item"
     }
   ],
   "aggregates": [],
@@ -4127,33 +4335,37 @@
     "d9b-station-write-name-quiz",
     "d9b-restaurant-not-understand-quiz",
     "d9b-airport-slow-quiz",
-    "d9b-drugstore-repair-three-turn"
+    "d9b-drugstore-repair-three-turn",
+    "d10-station-two-explanations-not-understand-recall",
+    "d10-hotel-checkin-write-request-recall",
+    "d10-souvenir-lucky-cat-gohyaku-en-four-choice",
+    "d10-convenience-drink-hyaku-en-four-choice",
+    "d10-matcha-cookie-sen-en-four-choice",
+    "d10-drugstore-lotion-item-confirm-recall",
+    "d10-convenience-bento-heating-four-choice"
   ],
   "milestones": [],
   "burden_reports": [],
   "in_progress": null,
   "next_action": {
-    "task_id": "R04",
-    "target_dimension": "mixed_review",
-    "activity": "12/16優先兩個新修復語句RV17–18，並依時間複習價格RV14–16及RV11確認商品、RV12加熱問句。",
-    "reason": "新修復句當日成功，需隔日提取；原有到期排程保留。",
-    "due_date": "2026-12-16",
+    "task_id": "C02",
+    "target_dimension": "mixed_learning",
+    "activity": "下次先檢查當日到期複習，再開始C02結帳與付款：信用卡、現金與店員詢問付款方式；逐輪進行並提供新句音訊或如實標示備援。",
+    "reason": "Day 10七項到期複習首次全部正確；R02與N02已有文字L3證據，適合新增付款情境。C02尚未開始或評估；最近既有到期項目為12/18 RV02、RV13，應依實際開課日期優先處理。",
+    "due_date": null,
     "due_day": null
   },
   "session_notes": {
-    "session_id": "20261215-S02",
-    "date": "2026-12-15",
+    "session_id": "20261216-S01",
+    "date": "2026-12-16",
     "planned_minutes": 5,
     "actual_minutes": null,
-    "self_reported_practice": [
-      "兩個R04新句：學習者回報已完成聆聽及跟念；外部朗讀入口，未核驗播放、次數或發音。"
-    ],
+    "self_reported_practice": [],
     "assessment_limitations": [
-      "9/9首次完全正確、18/18分；複習1題、回憶2題、情境3輪、小考3題；任務rubric另計80%。",
-      "R04文字L3暫定；中文情境支架下完成修復，不認定獨立任務或真實口語修復。",
-      "全部TEXT，外部朗讀非獨立音檔，可能顯示翻譯，未核驗回看、播放、聽力、口說或發音。",
-      "800円です。為情境刺激曝光，不列核心語塊或已掌握價格；新核心語塊2個，隔日複習12/16。舊語句提前練習保留原排程。",
-      "同日新session一次，計畫追加5分鐘，實際未知。"
+      "Day 10到期複習7/7首次完全正確、14/14分，無教學提示；自由文字提取3題6/6，四選一文字辨識4題8/8。沒有未完成題或補強重試；未新增多輪任務或獨立綜合小考。",
+      "五個隔日項目RV14–18推進至3日間隔（12/19）；兩個三日項目RV11–12推進至7日間隔（12/23），沿用原檔間隔與stage對應；其餘排程未改動。",
+      "全部TEXT；外部朗讀入口非獨立音檔，可能顯示翻譯，未核驗播放、回看、翻譯使用或實際間隔時數；未收到聆聽或跟念自述。聽力、口說及發音未測，不列嚴格盲測保留率。",
+      "所有任務文字Can-do維持L3，口語未知；無新增核心語塊。預設5分鐘計畫預算，實際耗時未知；新增1次session，C02僅列下一步。"
     ]
   },
   "session_notes_history": [
@@ -4332,6 +4544,19 @@
         "全部TEXT，外部朗讀非獨立音檔，可能顯示翻譯，未核驗回看、播放、聽力、口說或發音。",
         "800円です。為情境刺激曝光，不列核心語塊或已掌握價格；新核心語塊2個，隔日複習12/16。舊語句提前練習保留原排程。",
         "同日新session一次，計畫追加5分鐘，實際未知。"
+      ]
+    },
+    {
+      "session_id": "20261216-S01",
+      "date": "2026-12-16",
+      "planned_minutes": 5,
+      "actual_minutes": null,
+      "self_reported_practice": [],
+      "assessment_limitations": [
+        "Day 10到期複習7/7首次完全正確、14/14分，無教學提示；自由文字提取3題6/6，四選一文字辨識4題8/8。沒有未完成題或補強重試；未新增多輪任務或獨立綜合小考。",
+        "五個隔日項目RV14–18推進至3日間隔（12/19）；兩個三日項目RV11–12推進至7日間隔（12/23），沿用原檔間隔與stage對應；其餘排程未改動。",
+        "全部TEXT；外部朗讀入口非獨立音檔，可能顯示翻譯，未核驗播放、回看、翻譯使用或實際間隔時數；未收到聆聽或跟念自述。聽力、口說及發音未測，不列嚴格盲測保留率。",
+        "所有任務文字Can-do維持L3，口語未知；無新增核心語塊。預設5分鐘計畫預算，實際耗時未知；新增1次session，C02僅列下一步。"
       ]
     }
   ]
