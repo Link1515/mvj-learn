@@ -3,7 +3,7 @@
 ```json
 {
   "schema_version": "1.0",
-  "revision": 49,
+  "revision": 50,
   "profile": {
     "goal": "Japan travel communication",
     "native_language": "zh-Hant",
@@ -16,13 +16,13 @@
   },
   "calendar": {
     "start_date": "2026-12-07",
-    "last_session_date": "2026-12-19",
+    "last_session_date": "2026-12-20",
     "date_confidence": "known",
-    "learning_day_index": 13
+    "learning_day_index": 14
   },
   "totals": {
-    "sessions": 17,
-    "planned_minutes": 100,
+    "sessions": 18,
+    "planned_minutes": 105,
     "known_actual_minutes": 0,
     "sessions_with_known_actual_minutes": 0,
     "active_dates": [
@@ -38,7 +38,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ]
   },
   "task_states": {
@@ -84,9 +85,10 @@
         "D8B03",
         "D8B08",
         "D9B04",
-        "D12Q01"
+        "D12Q01",
+        "D14Q01"
       ],
-      "last_assessed_date": "2026-12-18",
+      "last_assessed_date": "2026-12-20",
       "weaknesses": [
         "L3 暫定：已有當日主動表達及一次熟悉文字任務成功；尚未符合 L4 跨日門檻。",
         "重述後仍不懂時需要其他修復策略。",
@@ -100,7 +102,8 @@
         "Day 7：すみません於12/13首次文字提取2/2；距D4O01為3個日曆日，未核驗是否回看及是否滿72小時；RV01前進至7日間隔，下次12/20。",
         "Day 8追加：搭話與問價組合正確；提前提取重述句2/2，RV02原到期12/18保留；未新增獨立修復任務。",
         "Day9追加：相關舊語句提前文字提取成功；保留原排程，未新增跨日或口語能力證據。",
-        "Day12：到期重述句首次2/2；距原排程7日曆日，中間提前練習，未核驗時數與回看；RV02下次2027/01/01。"
+        "Day12：到期重述句首次2/2；距原排程7日曆日，中間提前練習，未核驗時數與回看；RV02下次2027/01/01。",
+        "Day14：RV01「すみません」到期複習首次無提示文字提取2/2；距D7Q01為7個日曆日，未核驗回看與實際間隔時數；未新增完整獨立R01任務，文字L3維持，聽力、口說及發音未測。"
       ]
     },
     "R02": {
@@ -155,9 +158,10 @@
         "D12O01",
         "D12O02",
         "D13Q03",
-        "D13Q04"
+        "D13Q04",
+        "D14Q02"
       ],
-      "last_assessed_date": "2026-12-19",
+      "last_assessed_date": "2026-12-20",
       "weaknesses": [
         "指定商品句曾混淆 kore / koru / kure 及 kudasai / kudasui；最終小考正確。",
         "肯定應答小考未完成，重新教學後正確，優先隔日提取。",
@@ -173,7 +177,8 @@
         "Day9追加：相關舊語句提前文字提取成功；保留原排程，未新增跨日或口語能力證據。",
         "Day 11：舊語句提前文字提取2/2；保留原排程，未新增跨日或口語證據。",
         "Day12：對話拒袋及接受加熱正確，保留原複習排程。",
-        "Day13：RV03與RV04兩個購物語塊首次無提示文字提取4/4。距前次排程觀察7個日曆日；未核驗回看與實際間隔時數；未新增完整獨立購物任務，維持L3；聽力、口說及發音未測。"
+        "Day13：RV03與RV04兩個購物語塊首次無提示文字提取4/4。距前次排程觀察7個日曆日；未核驗回看與實際間隔時數；未新增完整獨立購物任務，維持L3；聽力、口說及發音未測。",
+        "Day14：RV05「いりません」到期複習首次無提示文字提取2/2；距D7Q02為7個日曆日，未核驗回看與實際間隔時數；未新增完整獨立購物任務，文字L3維持，聽力、口說及發音未測。"
       ]
     },
     "R03": {
@@ -466,6 +471,39 @@
         "Day12追加：新付款問句四選一文字辨識及兩種情境應答首次6/6；無羅馬拼音提示但可見日文及中文需求，未測獨立任務與純聽力；維持L3。",
         "Day13：RV20現金付款句首次文字提取2/2；RV22付款問句四選一文字辨識2/2。距前次觀察各1個日曆日；未核驗回看與實際間隔時數；未新增獨立完整結帳任務，維持L3；聽力、口說及發音仍未測。"
       ]
+    },
+    "N03": {
+      "text_level": null,
+      "oral_level": null,
+      "highest_text_level": null,
+      "highest_oral_level": null,
+      "dimensions": {
+        "audio_recognition": "unknown",
+        "audio_comprehension": "unknown",
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "pronunciation": "unknown",
+        "text_interaction": "unknown",
+        "oral_interaction": "unknown",
+        "repair": "unknown",
+        "transfer": "unknown"
+      },
+      "needs_review": true,
+      "evidence_ids": [
+        "D14P01",
+        "D14P02",
+        "D14P03",
+        "D14P04",
+        "D14P05",
+        "D14Q03"
+      ],
+      "last_assessed_date": "2026-12-20",
+      "weaknesses": [
+        "Day14教學曝光5個時間語塊；5/5羅馬拼音回答均在完整示範後完成，屬模仿練習，不是無提示提取。",
+        "30分鐘意思選擇題首次2/2，但題幹及選項均為中文，只確認時間概念，不作日語理解證據。",
+        "尚未評估日語時間表達的獨立辨識、無提示提取、不同時間數字與分鐘變化、聽力、口說、發音或跨情境任務。"
+      ]
     }
   },
   "chunks": {
@@ -481,7 +519,10 @@
         "text_recall": "retained",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
-      }
+      },
+      "audio_resource_ids": [
+        "AR_D14_RV01"
+      ]
     },
     "R01_CH02": {
       "expression": "もう一度お願いします",
@@ -546,7 +587,10 @@
         "text_recall": "retained",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
-      }
+      },
+      "audio_resource_ids": [
+        "AR_D14_RV05"
+      ]
     },
     "R03_CH01": {
       "expression": "もう少しゆっくりお願いします",
@@ -797,6 +841,91 @@
       "audio_resource_ids": [
         "AR_D13_RV22"
       ]
+    },
+    "N03_CH01": {
+      "expression": "何時ですか？",
+      "reading": "なんじですか？",
+      "meaning_zh_hant": "請問現在幾點？",
+      "task_ids": [
+        "N03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D14_N03_CH01"
+      ]
+    },
+    "N03_CH02": {
+      "expression": "三時です。",
+      "reading": "さんじです。",
+      "meaning_zh_hant": "三點。",
+      "task_ids": [
+        "N03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D14_N03_CH02"
+      ]
+    },
+    "N03_CH03": {
+      "expression": "十時までです。",
+      "reading": "じゅうじまでです。",
+      "meaning_zh_hant": "到十點為止。",
+      "task_ids": [
+        "N03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D14_N03_CH03"
+      ]
+    },
+    "N03_CH04": {
+      "expression": "30分かかります。",
+      "reading": "さんじゅっぷん かかります。",
+      "meaning_zh_hant": "需要30分鐘。",
+      "task_ids": [
+        "N03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D14_N03_CH04"
+      ]
+    },
+    "N03_CH05": {
+      "expression": "何分かかりますか？",
+      "reading": "なんぷん かかりますか？",
+      "meaning_zh_hant": "請問需要幾分鐘？",
+      "task_ids": [
+        "N03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D14_N03_CH05"
+      ]
     }
   },
   "audio_resources": [
@@ -871,6 +1000,90 @@
       "contains_transcript_or_translation": true,
       "verified_at": null,
       "notes": "2026-12-19作答後回饋提供；外部朗讀入口，非獨立音訊檔；未驗證播放。"
+    },
+    {
+      "audio_resource_id": "AR_D14_RV01",
+      "text_exact": "すみません",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E3%81%99%E3%81%BF%E3%81%BE%E3%81%9B%E3%82%93&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20RV01作答後回饋；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_RV05",
+      "text_exact": "いりません",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E3%81%84%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20RV05作答後回饋；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_N03_CH01",
+      "text_exact": "何時ですか？",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E4%BD%95%E6%99%82%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20N03新句教學；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_N03_CH02",
+      "text_exact": "三時です。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E4%B8%89%E6%99%82%E3%81%A7%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20N03新句教學；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_N03_CH03",
+      "text_exact": "十時までです。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E5%8D%81%E6%99%82%E3%81%BE%E3%81%A7%E3%81%A7%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20N03新句教學；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_N03_CH04",
+      "text_exact": "30分かかります。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=30%E5%88%86%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20N03新句教學；外部朗讀入口，非獨立音訊檔；播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D14_N03_CH05",
+      "text_exact": "何分かかりますか？",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E4%BD%95%E5%88%86%E3%81%8B%E3%81%8B%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "2026-12-20N03新句教學；外部朗讀入口，非獨立音訊檔；播放未驗證。"
     }
   ],
   "review_queue": [
@@ -879,10 +1092,10 @@
       "target_id": "R01_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D7Q01",
-      "interval_days": 7,
-      "stage": 4,
-      "due_date": "2026-12-20",
+      "last_observation_id": "D14Q01",
+      "interval_days": 14,
+      "stage": 5,
+      "due_date": "2027-01-03",
       "due_day": null,
       "status": "scheduled"
     },
@@ -927,10 +1140,10 @@
       "target_id": "R02_CH03",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D7Q02",
-      "interval_days": 7,
-      "stage": 4,
-      "due_date": "2026-12-20",
+      "last_observation_id": "D14Q02",
+      "interval_days": 14,
+      "stage": 5,
+      "due_date": "2027-01-03",
       "due_day": null,
       "status": "scheduled"
     },
@@ -1135,6 +1348,66 @@
       "interval_days": 3,
       "stage": 2,
       "due_date": "2026-12-22",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV23",
+      "target_id": "N03_CH01",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": null,
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2026-12-21",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV24",
+      "target_id": "N03_CH02",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": null,
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2026-12-21",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV25",
+      "target_id": "N03_CH03",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": null,
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2026-12-21",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV26",
+      "target_id": "N03_CH04",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": null,
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2026-12-21",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV27",
+      "target_id": "N03_CH05",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": null,
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2026-12-21",
       "due_day": null,
       "status": "scheduled"
     }
@@ -5388,6 +5661,270 @@
       "audio_playback_observed": null,
       "audio_playback_self_reported": null,
       "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14Q01",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "R01",
+      "target_id": "R01_CH01",
+      "item_signature": "d14-rv01-sumimasen-station-staff-approach-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 7,
+      "retention_contaminated": null,
+      "notes": "首次作答 su mi ma se n；正確表達：すみません。首次無提示2/2。距D7Q01為7個日曆日；未核驗回看及實際間隔時數。作答後提供Google翻譯外部朗讀入口，播放未驗證；未測口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_RV01",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14Q02",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "R02",
+      "target_id": "R02_CH03",
+      "item_signature": "d14-rv05-irimasen-cafe-straw-decline-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 7,
+      "retention_contaminated": null,
+      "notes": "首次作答 i ri ma se n；正確表達：いりません。首次無提示2/2。距D7Q02為7個日曆日；未核驗回看及實際間隔時數。作答後提供Google翻譯外部朗讀入口，播放未驗證；未測口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_RV05",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14P01",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH01",
+      "item_signature": "d14-n03-ask-current-time-imitation",
+      "mode": "TEXT",
+      "dimension": "imitation",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "模仿回答 nan ji de su ka；完整日語句及羅馬拼音已先展示，記為示範後文字模仿成功，不計無提示提取。Google翻譯外部朗讀入口已呈現，播放未驗證。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_N03_CH01",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14P02",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH02",
+      "item_signature": "d14-n03-three-oclock-imitation",
+      "mode": "TEXT",
+      "dimension": "imitation",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "模仿回答 san ji de su；完整日語句及羅馬拼音已先展示，記為示範後文字模仿成功，不計無提示提取。Google翻譯外部朗讀入口已呈現，播放未驗證。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_N03_CH02",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14P03",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH03",
+      "item_signature": "d14-n03-ten-oclock-until-imitation",
+      "mode": "TEXT",
+      "dimension": "imitation",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "模仿回答 juu ji ma de su；完整日語句及羅馬拼音已先展示，記為示範後文字模仿成功，不計無提示提取。Google翻譯外部朗讀入口已呈現，播放未驗證。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_N03_CH03",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14P04",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH04",
+      "item_signature": "d14-n03-thirty-minutes-duration-imitation",
+      "mode": "TEXT",
+      "dimension": "imitation",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "模仿回答 san juppun kakarimasu；完整日語句及羅馬拼音已先展示，記為示範後文字模仿成功，不計無提示提取。Google翻譯外部朗讀入口已呈現，播放未驗證。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_N03_CH04",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14P05",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH05",
+      "item_signature": "d14-n03-ask-duration-imitation",
+      "mode": "TEXT",
+      "dimension": "imitation",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "模仿回答 nan pun ka ka ri ma su ka；完整日語句及羅馬拼音已先展示，記為示範後文字模仿成功，不計無提示提取。Google翻譯外部朗讀入口已呈現，播放未驗證。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D14_N03_CH05",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D14Q03",
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "learning_day_index": 14,
+      "task_id": "N03",
+      "target_id": "N03_CH04",
+      "item_signature": "d14-n03-thirty-minute-duration-meaning-mcq",
+      "mode": "TEXT",
+      "dimension": "situational_judgment",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": null,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "選B，對應「需要30分鐘」。題幹與選項均為中文，只確認已教時間概念；不作日語句子理解、聽力或獨立N03任務證據。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": null,
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
     }
   ],
   "aggregates": [],
@@ -5545,33 +6082,40 @@
     "d13-convenience-hyaku-en-price-reading-mcq",
     "d13-souvenir-sen-en-price-reading-mcq",
     "d13-hotel-not-understand-free-recall",
-    "d13-station-write-request-free-recall"
+    "d13-station-write-request-free-recall",
+    "d14-rv01-sumimasen-station-staff-approach-free-recall",
+    "d14-rv05-irimasen-cafe-straw-decline-free-recall",
+    "d14-n03-ask-current-time-imitation",
+    "d14-n03-three-oclock-imitation",
+    "d14-n03-ten-oclock-until-imitation",
+    "d14-n03-thirty-minutes-duration-imitation",
+    "d14-n03-ask-duration-imitation",
+    "d14-n03-thirty-minute-duration-meaning-mcq"
   ],
   "milestones": [],
   "burden_reports": [],
   "in_progress": null,
   "next_action": {
-    "task_id": "R01",
+    "task_id": "N03",
     "target_dimension": "text_recall",
-    "activity": "12/20優先複習RV01（すみません）及RV05（いりません），再依時間安排12/21項目。",
-    "reason": "12/19九項到期複習全部首次2/2；下一批到期項目為RV01與RV05。",
-    "due_date": "2026-12-20",
+    "activity": "12/21先從到期項目挑選1–3項複習，再對N03_CH01–CH05進行無提示羅馬拼音回憶；之後練習4、7、9點及分鐘讀法。",
+    "reason": "RV01與RV05於12/20到期複習首次4/4；N03五個語塊目前只有示範後模仿，尚未完成獨立提取。",
+    "due_date": "2026-12-21",
     "due_day": null
   },
   "session_notes": {
-    "session_id": "20261219-S01",
-    "date": "2026-12-19",
-    "planned_minutes": null,
+    "session_id": "20261220-S01",
+    "date": "2026-12-20",
+    "planned_minutes": 5,
     "actual_minutes": null,
     "self_reported_practice": [],
     "assessment_limitations": [
-      "Day13到9項到期複習全部首次2/2；共9題、18/18分，9/9題完全正確。",
-      "5項為無提示羅馬拼音文字提取，4項為日文文字辨識；全部TEXT，不計純聽力、口說或發音成績。",
-      "6個作答後回饋有提供Google翻譯external_tts_page入口，均非獨立音訊檔，可能顯示譯文；服務及播放未驗證，也未收到學習者自述播放。RV20、RV14、RV15回饋未附外部朗讀入口。",
-      "延遲日期依日曆日差記為1、3、7日；未核驗實際間隔時數、是否回看對話或其他污染，不作嚴格盲測認定。",
-      "R02、N02、R04、C02文字Can-do維持L3，口語等級維持null；未新增完整獨立任務證據。",
-      "RV20/RV22下次12/22；RV14至RV18下次12/26；RV03/RV04下次2027/01/02。",
-      "本次計畫分鐘與實際分鐘均未知；不增加planned_minutes與known_actual_minutes。"
+      "Day14到期複習RV01與RV05均首次無提示文字提取2/2；合計2題、4/4分、2/2題完全正確。距前次有效觀察各7個日曆日；未核驗回看與實際間隔時數。兩項複習間隔推進至14日，下次2027/01/03。",
+      "N03教學五個時間語塊；五次羅馬拼音回答均在完整日語句及示範後完成，5/5模仿練習成功，未計無提示提取或獨立Can-do成功。",
+      "N03另有一題中文語意選擇題首次2/2；題幹與選項均為中文，只確認「30分鐘」概念，不作日語理解或聽力證據。",
+      "全部為TEXT；本輪提供的Google翻譯external_tts_page均為外部朗讀入口、非獨立音訊檔，可能顯示譯文；服務及播放未驗證，也未收到學習者自述播放。未測純聽力、口說及發音。",
+      "N03文字與口語Can-do均維持未知；五個新語塊安排12/21首次無提示文字提取。其他12/21到期複習項目依當次可用時間選取。",
+      "本次計畫5分鐘；實際分鐘未知，不增加known_actual_minutes。"
     ]
   },
   "session_notes_history": [
@@ -5824,6 +6368,21 @@
         "R02、N02、R04、C02文字Can-do維持L3，口語等級維持null；未新增完整獨立任務證據。",
         "RV20/RV22下次12/22；RV14至RV18下次12/26；RV03/RV04下次2027/01/02。",
         "本次計畫分鐘與實際分鐘均未知；不增加planned_minutes與known_actual_minutes。"
+      ]
+    },
+    {
+      "session_id": "20261220-S01",
+      "date": "2026-12-20",
+      "planned_minutes": 5,
+      "actual_minutes": null,
+      "self_reported_practice": [],
+      "assessment_limitations": [
+        "Day14到期複習RV01與RV05均首次無提示文字提取2/2；合計2題、4/4分、2/2題完全正確。距前次有效觀察各7個日曆日；未核驗回看與實際間隔時數。兩項複習間隔推進至14日，下次2027/01/03。",
+        "N03教學五個時間語塊；五次羅馬拼音回答均在完整日語句及示範後完成，5/5模仿練習成功，未計無提示提取或獨立Can-do成功。",
+        "N03另有一題中文語意選擇題首次2/2；題幹與選項均為中文，只確認「30分鐘」概念，不作日語理解或聽力證據。",
+        "全部為TEXT；本輪提供的Google翻譯external_tts_page均為外部朗讀入口、非獨立音訊檔，可能顯示譯文；服務及播放未驗證，也未收到學習者自述播放。未測純聽力、口說及發音。",
+        "N03文字與口語Can-do均維持未知；五個新語塊安排12/21首次無提示文字提取。其他12/21到期複習項目依當次可用時間選取。",
+        "本次計畫5分鐘；實際分鐘未知，不增加known_actual_minutes。"
       ]
     }
   ]
