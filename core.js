@@ -34,10 +34,9 @@ function targetName(id) {
 const validDate = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(Date.parse(d)) && new Date(d + 'T12:00:00Z').toISOString().slice(0, 10) === d;
 const record = v => v && typeof v === 'object' && !Array.isArray(v);
 function parse(raw) {
-    const t = raw.replace(/^\uFEFF/, '').trim(), m = t.match(/```(?:json)?\s*\r?\n([\s\S]*?)\r?\n```/i);
     let s;
     try {
-        s = JSON.parse(t.startsWith('{') ? t : m ? m[1] : t);
+        s = JSON.parse(raw.trim());
     }
     catch {
         throw Error('無法解析 JSON，請確認 MVJ_STATE 完整。');

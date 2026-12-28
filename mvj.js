@@ -1,5 +1,6 @@
 'use strict';
 // Data source selection, refresh and rendering coordination.
+const progressFileName = 'mvj-progress.json';
 let loadedProgress = null, loadRequest = 0, loadPending = true;
 function sourceStatus(text, warn = false) {
     $('source').innerHTML = `<span class="dot ${warn ? 'warn' : ''}"></span>${text}`;
@@ -42,13 +43,13 @@ async function refresh() {
     }
     const request = beginLoad();
     try {
-        const r = await fetch('./mvj-progress.md', { cache: 'no-store' });
+        const r = await fetch('./' + progressFileName, { cache: 'no-store' });
         if (!r.ok)
-            throw Error(r.status === 404 ? '尚未放入 mvj-progress.md' : '進度檔讀取失敗（HTTP ' + r.status + '）');
+            throw Error(r.status === 404 ? '尚未放入 ' + progressFileName : '進度檔讀取失敗（HTTP ' + r.status + '）');
         const blob = await r.blob();
         const raw = await blob.text();
         if (request === loadRequest)
-            accept(raw, blob, 'mvj-progress.md', 'server');
+            accept(raw, blob, progressFileName, 'server');
     }
     catch (e) {
         if (request !== loadRequest)
