@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 61,
+  "revision": 62,
   "profile": {
     "goal": "Japan travel communication",
     "native_language": "zh-Hant",
@@ -13,13 +13,13 @@
   },
   "calendar": {
     "start_date": "2026-12-07",
-    "last_session_date": "2026-12-28",
+    "last_session_date": "2026-12-29",
     "date_confidence": "known",
-    "learning_day_index": 22
+    "learning_day_index": 23
   },
   "totals": {
-    "sessions": 35,
-    "planned_minutes": 190,
+    "sessions": 36,
+    "planned_minutes": 195,
     "known_actual_minutes": 0,
     "sessions_with_known_actual_minutes": 0,
     "active_dates": [
@@ -44,7 +44,8 @@
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ]
   },
   "task_states": {
@@ -755,9 +756,11 @@
         "D22S02I03",
         "D22S02I04",
         "D22S03I03",
-        "D22S03I04"
+        "D22S03I04",
+        "D23Q01",
+        "D23Q02"
       ],
-      "last_assessed_date": "2026-12-28",
+      "last_assessed_date": "2026-12-29",
       "weaknesses": [
         "Day19：核心目的地問句無提示羅馬拼音文字提取2/2；三種站務員回答（肯定、否定、轉乘）文字選擇辨識3/3。均為TEXT活動，不作純聽力或口說證據。",
         "轉乘確認問句需教學支架：首次使用文法正確但意圖不同的「請在下一站轉車」請求句；第二次將reba中的ba寫成bu；之後單獨片段「乗り換えれば」模仿正確。完整確認問句尚未無提示完整提取。",
@@ -767,7 +770,8 @@
         "Day20多輪文字任務使用中文情境支架及教學回饋，整體為assisted；仍需無中文答案支架的獨立多輪測試。聽力、口說、發音未測。",
         "Day21東京目的地問句變體首次2/2；站務員肯定／否定回答reading辨識3/3。轉乘確認句在完整中文對應提示下補強正確，列assisted；RV56、RV57仍待無中文答案提示複習。多輪任務未取得無支架獨立成功，文字L3維持；聽力、口說及發音未測。",
         "Day22 RV56完整目標句1/2（題幹未指明轉乘地點，回答在一般情境成立）；RV57同答中動詞語塊2/2，非獨立額外題。多輪資訊理解2/2，轉乘補強1/2（wa應為no），結束對話更正2/2（未學道謝不扣分）。整體assisted，文字L3維持；下次用明確情境且無答案支架重新評估目的地問句與完整轉乘確認。",
-        "Day22 S02轉乘補強4題8/8（非獨立首次）；S03京都問句與轉乘指示初答各2/2，既有變體／同日曝光，未新增完整獨立多輪或乾淨保留；RV51、55、56、57排程保留。 文字L3維持，口語未知。"
+        "Day22 S02轉乘補強4題8/8（非獨立首次）；S03京都問句與轉乘指示初答各2/2，既有變體／同日曝光，未新增完整獨立多輪或乾淨保留；RV51、55、56、57排程保留。 文字L3維持，口語未知。",
+        "Day23：RV56次日無提示完整文字提取2/2；距D22Q02為1個日曆日，未核驗實際間隔時數及期間回看。答案曝光後重複輸入2/2僅列practice_score，不重複計分。京都目的地問句初答2/2，但與D20Q01、D22S03I03相同且前一日已曝光，標記污染，不作乾淨延遲保留；RV51不提前延長。最後轉乘確認回合已提供完整中文目標句，重複輸入列練習，不代表獨立多輪任務成功。TEXT模式，聽力、口說及發音未測。"
       ]
     }
   },
@@ -1699,7 +1703,7 @@
       ],
       "status_by_dimension": {
         "reading": "emerging",
-        "text_recall": "assisted",
+        "text_recall": "independent",
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
       },
@@ -2937,6 +2941,18 @@
       "contains_transcript_or_translation": true,
       "verified_at": null,
       "notes": "Day22追加學習實際呈現的作答後外部朗讀入口；非獨立音訊，未驗證服務及播放。"
+    },
+    {
+      "audio_resource_id": "AR_D23_001",
+      "text_exact": "この電車は京都に行きますか？",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E3%81%93%E3%81%AE%E9%9B%BB%E8%BB%8A%E3%81%AF%E4%BA%AC%E9%83%BD%E3%81%AB%E8%A1%8C%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day23 京都目的地問句作答後回饋提供的外部朗讀入口；非獨立音訊，服務及播放未驗證。"
     }
   ],
   "review_queue": [
@@ -3605,10 +3621,10 @@
       "target_id": "T02_CH05",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D22Q02",
-      "interval_days": 1,
-      "stage": 0,
-      "due_date": "2026-12-29",
+      "last_observation_id": "D23Q01",
+      "interval_days": 3,
+      "stage": 1,
+      "due_date": "2027-01-01",
       "due_day": null,
       "status": "scheduled"
     },
@@ -13632,6 +13648,72 @@
       "audio_playback_observed": null,
       "audio_playback_self_reported": null,
       "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D23Q01",
+      "session_id": "20261229-S01",
+      "date": "2026-12-29",
+      "learning_day_index": 23,
+      "task_id": "T02",
+      "target_id": "T02_CH05",
+      "item_signature": "d23-rv56-next-station-transfer-confirmation-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": 2,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": null,
+      "notes": "首次無提示回答：tsu gi no e ki de no ri ka e re ba ii de su ka，與目標句「次の駅で乗り換えればいいですか？」完全相符，2/2。距D22Q02為1個日曆日；未核驗實際間隔時數或期間是否回看，故不宣稱嚴格盲測。作答後提供既有AR_D19_005 Google翻譯外部朗讀入口；非獨立音訊，播放未驗證且未自述聆聽。答案曝光後再次輸入相同句，記practice_score 2/2，不重複計入首次題數。純文字提取，不作聽力、口說或發音證據。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D19_005",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D23Q02",
+      "session_id": "20261229-S01",
+      "date": "2026-12-29",
+      "learning_day_index": 23,
+      "task_id": "T02",
+      "target_id": "T02_CH01",
+      "item_signature": "d23-t02-kyoto-destination-free-recall-repeat",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": null,
+      "response_ms": null,
+      "retention_delay_days": 1,
+      "retention_contaminated": true,
+      "notes": "首次回答：ko no den sha wa Kyoto ni i ki ma su ka，2/2。與D20Q01及D22S03I03為相同京都目的地問句，且前一日D22S03I03已再次曝光；標記retention_contaminated=true，不作乾淨延遲保留或新轉移證據。作答後提供AR_D23_001 Google翻譯外部朗讀入口；頁面可能顯示譯文，播放未驗證且未自述聆聽。純文字提取，不作聽力、口說或發音證據。RV51不因這次受污染的重複而提前延長間隔。",
+      "event_type": "item",
+      "audio_resource_id": "AR_D23_001",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
     }
   ],
   "aggregates": [],
@@ -13966,7 +14048,9 @@
     "d22-s04-quiz-buy-this",
     "d22-s04-quiz-price",
     "d22-s04-quiz-duration",
-    "d22-s04-quiz-station-location"
+    "d22-s04-quiz-station-location",
+    "d23-rv56-next-station-transfer-confirmation-free-recall",
+    "d23-t02-kyoto-destination-free-recall-repeat"
   ],
   "milestones": [],
   "burden_reports": [],
@@ -13974,23 +14058,23 @@
   "next_action": {
     "task_id": "T02",
     "target_dimension": "text_interaction",
-    "activity": "下次先依到期佇列複習RV56及RV19–RV22、RV51、RV55；RV56使用明確但不含完整中文答案的等值轉乘情境，先核對已教語塊。其後接續T02獨立多輪任務：自行詢問目的地、讀解否定與轉乘指示、自行確認下一步。道謝用語如要納入，須先正式教學與練習，不作既有能力扣分。",
-    "reason": "Day22五項排程均取得證據，四項2/2、一項1/2；RV57為RV56內語塊證據，非額外獨立作答。T02三輪更正5/6，整體協助下完成，獨立任務仍待驗證。 三次追加：轉乘補強8/8，其他弱點初答7/8（書寫請求修正2/2），混合小考初答10/10；原排程與L3維持，仍優先檢驗隔日無提示保留及T02獨立多輪。",
-    "due_date": "2026-12-29",
+    "activity": "下次先處理仍到期的RV19–RV22（付款語塊與付款問句）及RV55（下一站轉乘指示reading），依當次時間挑選少量項目；之後以不直接提供完整中文目標句的方式完成T02獨立多輪任務：自行詢問目的地、讀解否定與轉乘指示、自行確認下一步。RV51京都問句因D22已曝光且D23重複，不列乾淨延遲保留；後續改用已教目的地的等值變體檢查。RV56下次排程為2027-01-01。",
+    "reason": "Day23 RV56首次無提示2/2，已依成功提取推進至3日間隔；答案曝光後重複輸入另記練習2/2。京都目的地問句2/2，但同句前一日已曝光，標記污染且不推進RV51。完整獨立T02多輪任務仍未取得無支架成功證據；確認句回合提供了完整中文目標句。",
+    "due_date": "2026-12-30",
     "due_day": null
   },
   "session_notes": {
-    "session_id": "20261228-S04",
-    "date": "2026-12-28",
+    "session_id": "20261229-S01",
+    "date": "2026-12-29",
     "planned_minutes": 5,
     "actual_minutes": null,
     "self_reported_practice": [],
     "assessment_limitations": [
-      "Session35五題無教學提示文字初答10/10，5/5題完全正確，無重試；車站問句同日曾曝光，並非獨立延遲保留。",
-      "三次追加共13題，初答／初次補強混合展示25/26、12/13題完全正確；其中S02四題8/8僅補強，S03–S04九題有效初答17/18、8/9題完全正確。修正後13/13題達成，合計26/26僅為教學成果，不當成獨立能力評量。",
-      "Day22四場計畫20分鐘，完成計畫目標；未加入新教材或新核心語塊。",
-      "計畫5分鐘，實際耗時未知；無自述聆聽或跟念。TEXT模式，朗讀入口未驗證，不計聽力、口說、發音或乾淨延遲保留。",
-      "同日追加場次計一次，學習日及active_dates不增加；原review_queue不變。"
+      "RV56首次無提示完整提取2/2；距D22Q02為1個日曆日，未核驗實際間隔時數及期間回看。答案曝光後再次輸入相同句，記practice_score 2/2，不重複計入首次得分。",
+      "京都目的地問句首次2/2，但與D20Q01及D22S03I03相同，前一日已曝光，標記retention_contaminated=true；不作乾淨延遲保留或新轉移證據，RV51不提前延長。",
+      "最後轉乘確認回合的提示已直接提供完整中文目標句；相同日文句在答案曝光後重複輸入，僅列練習，不作獨立首次提取或完整獨立T02多輪任務成功。",
+      "本次為TEXT文字活動。Google翻譯外部朗讀入口在作答後提供，非獨立音訊；服務及播放未驗證，學習者未自述聆聽。未測純聽力、口說及發音。",
+      "計畫5分鐘，實際耗時未知；不增加known_actual_minutes。新增一個學習日及一個session。"
     ]
   },
   "session_notes_history": [
@@ -14499,6 +14583,20 @@
       "self_reported_practice": [],
       "assessment_limitations": [
         "Session34四題初答7/8、3/4題完全正確；書寫請求1/2，重試2/2，補強後8/8；重試不重複計入分母。",
+        "計畫5分鐘，實際耗時未知；無自述聆聽或跟念。TEXT模式，朗讀入口未驗證，不計聽力、口說、發音或乾淨延遲保留。",
+        "同日追加場次計一次，學習日及active_dates不增加；原review_queue不變。"
+      ]
+    },
+    {
+      "session_id": "20261228-S04",
+      "date": "2026-12-28",
+      "planned_minutes": 5,
+      "actual_minutes": null,
+      "self_reported_practice": [],
+      "assessment_limitations": [
+        "Session35五題無教學提示文字初答10/10，5/5題完全正確，無重試；車站問句同日曾曝光，並非獨立延遲保留。",
+        "三次追加共13題，初答／初次補強混合展示25/26、12/13題完全正確；其中S02四題8/8僅補強，S03–S04九題有效初答17/18、8/9題完全正確。修正後13/13題達成，合計26/26僅為教學成果，不當成獨立能力評量。",
+        "Day22四場計畫20分鐘，完成計畫目標；未加入新教材或新核心語塊。",
         "計畫5分鐘，實際耗時未知；無自述聆聽或跟念。TEXT模式，朗讀入口未驗證，不計聽力、口說、發音或乾淨延遲保留。",
         "同日追加場次計一次，學習日及active_dates不增加；原review_queue不變。"
       ]
