@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "revision": 66,
+  "revision": 68,
   "profile": {
     "goal": "Japan travel communication",
     "native_language": "zh-Hant",
@@ -13,13 +13,13 @@
   },
   "calendar": {
     "start_date": "2026-12-07",
-    "last_session_date": "2027-01-01",
+    "last_session_date": "2027-01-02",
     "date_confidence": "known",
-    "learning_day_index": 26
+    "learning_day_index": 27
   },
   "totals": {
-    "sessions": 39,
-    "planned_minutes": 210,
+    "sessions": 41,
+    "planned_minutes": 220,
     "known_actual_minutes": 0,
     "sessions_with_known_actual_minutes": 0,
     "active_dates": [
@@ -48,7 +48,8 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ]
   },
   "task_states": {
@@ -176,9 +177,11 @@
         "D13Q03",
         "D13Q04",
         "D14Q02",
-        "D22S04I02"
+        "D22S04I02",
+        "D27Q01",
+        "D27Q02"
       ],
-      "last_assessed_date": "2026-12-28",
+      "last_assessed_date": "2027-01-02",
       "weaknesses": [
         "指定商品句曾混淆 kore / koru / kure 及 kudasai / kudasui；最終小考正確。",
         "肯定應答小考未完成，重新教學後正確，優先隔日提取。",
@@ -196,7 +199,8 @@
         "Day12：對話拒袋及接受加熱正確，保留原複習排程。",
         "Day13：RV03與RV04兩個購物語塊首次無提示文字提取4/4。距前次排程觀察7個日曆日；未核驗回看與實際間隔時數；未新增完整獨立購物任務，維持L3；聽力、口說及發音未測。",
         "Day14：RV05「いりません」到期複習首次無提示文字提取2/2；距D7Q02為7個日曆日，未核驗回看與實際間隔時數；未新增完整獨立購物任務，文字L3維持，聽力、口說及發音未測。",
-        "Day22 S04指定購買句初答2/2，提前單句文字提取，不新增完整獨立購物任務。 文字L3維持，口語未知。"
+        "Day22 S04指定購買句初答2/2，提前單句文字提取，不新增完整獨立購物任務。 文字L3維持，口語未知。",
+        "Day27：RV03「これをください」首次2/2，但12/28曾再次曝光同句，非乾淨14日保留；RV04「はい、お願いします」首次2/2，距前次14個日曆日，未核驗回看及實際間隔時數。兩項均為TEXT單句提取，未新增完整獨立購物任務；聽力、口說及發音未測。"
       ]
     },
     "R03": {
@@ -524,9 +528,10 @@
         "D24Q01",
         "D24Q02",
         "D24Q03",
-        "D24Q04"
+        "D24Q04",
+        "D27Q03"
       ],
-      "last_assessed_date": "2026-12-30",
+      "last_assessed_date": "2027-01-02",
       "weaknesses": [
         "兩個付款句當日首次及變體自由文字提取正確；未測跨日保留。",
         "付款問句有一次四選一文字辨識正確；未測純聽力。",
@@ -535,7 +540,8 @@
         "Day12追加：新付款問句四選一文字辨識及兩種情境應答首次6/6；無羅馬拼音提示但可見日文及中文需求，未測獨立任務與純聽力；維持L3。",
         "Day13：RV20現金付款句首次文字提取2/2；RV22付款問句四選一文字辨識2/2。距前次觀察各1個日曆日；未核驗回看與實際間隔時數；未新增獨立完整結帳任務，維持L3；聽力、口說及發音仍未測。",
         "Day16：RV19/RV20文字提取及RV21/RV22四選一辨識首次8/8；下次12/29。未評估完整獨立結帳或聽說，維持L3。",
-        "Day24：RV19信用卡付款首次文字提取1/2（多出su），補強後2/2；RV20現金付款首次2/2；RV21付款問句reading 2/2；RV22現金／刷卡問句reading 2/2。均為TEXT文字活動；沒有純聽力、口說、發音或完整獨立結帳任務證據，C02文字L3維持。"
+        "Day24：RV19信用卡付款首次文字提取1/2（多出su），補強後2/2；RV20現金付款首次2/2；RV21付款問句reading 2/2；RV22現金／刷卡問句reading 2/2。均為TEXT文字活動；沒有純聽力、口說、發音或完整獨立結帳任務證據，C02文字L3維持。",
+        "Day27：RV19「カードでお願いします」在前次首次1/2、縮短至3日後，本次首次無提示TEXT文字提取2/2；未核驗實際間隔時數及是否回看。僅單句文字提取，未新增完整獨立結帳任務；聽力、口說及發音未測。"
       ]
     },
     "N03": {
@@ -808,6 +814,41 @@
         "Day25：RV51大阪目的地問句文字提取2/2；RV52–RV54列車問句／回答閱讀辨識6/6；T02京都至神戶獨立多輪文字任務rubric 8/8（四個適用構面，repair未測），為第二次不同日期、不同題目的獨立成功。任務中無提示使用「乗り換えれば」並更新RV57。Day24與Day25僅相隔一個日曆日，實際時數及期間是否回看／練習未核驗，文字Can-do維持L3；聽力、口說及發音仍未測。",
         "Day26：RV56「次の駅で乗り換えればいいですか？」首次無提示完整羅馬拼音文字提取2/2；距D23Q01為3個日曆日，未核驗實際間隔時數及期間回看／練習。確認助詞no、地點助詞de及條件形reba正確；此為單句TEXT提取，不是完整獨立多輪任務或口說證據，文字L3維持，聽力、口說及發音未測。"
       ]
+    },
+    "T03": {
+      "text_level": 3,
+      "oral_level": null,
+      "highest_text_level": 3,
+      "highest_oral_level": null,
+      "dimensions": {
+        "audio_recognition": "unknown",
+        "audio_comprehension": "unknown",
+        "reading": "assisted",
+        "text_recall": "emerging",
+        "oral_recall": "unknown",
+        "pronunciation": "unknown",
+        "text_interaction": "assisted",
+        "oral_interaction": "unknown",
+        "repair": "unknown",
+        "transfer": "unknown"
+      },
+      "needs_review": true,
+      "evidence_ids": [
+        "D27Q04",
+        "D27Q05",
+        "D27Q06",
+        "D27Q07",
+        "D27Q08",
+        "D27T01"
+      ],
+      "last_assessed_date": "2027-01-02",
+      "weaknesses": [
+        "Day27初次學習T03：月台問句「何番線ですか？」當日即時羅馬拼音文字提取2/2；出發時間問句「何時に出ますか？」在角色扮演中亦能生成。兩句均在同課程前段示範，未核驗是否回看，不是延遲保留證據。",
+        "月台回答「3番線です」及誤點通知「遅れています」的選擇確認均在日文、羅馬拼音及中文意思已展示後完成；列支架後文字練習，不作獨立日語閱讀理解或純聽力證據。",
+        "Day27車站多輪TEXT角色扮演rubric 5/8（intent 2、key_information 1、interaction 1、task_result 1、repair未測），結果partial。學習者能自行詢問月台、確認京都目的地及詢問出發時間；站務員回答附有羅馬拼音／中文支架。最後要求「是的，謝謝」時只回答hai，尚未完整表達感謝；也未獨立確認出發時間資訊。",
+        "T03文字L3暫定：已有主動文字表達，但完整任務仍受教學支架且部分完成；需在不同車站情境、減少中文翻譯的條件下再次評估。",
+        "本次全為TEXT；未測純聽力、口說、發音、實際語音互動或溝通修復。"
+      ]
     }
   },
   "chunks": {
@@ -877,7 +918,9 @@
         "oral_recall": "unknown",
         "audio_comprehension": "unknown"
       },
-      "audio_resource_ids": []
+      "audio_resource_ids": [
+        "AR_D13_RV04"
+      ]
     },
     "R02_CH03": {
       "expression": "いりません",
@@ -1761,6 +1804,108 @@
       },
       "audio_resource_ids": [
         "AR_D19_006"
+      ]
+    },
+    "T03_CH01": {
+      "expression": "何番線ですか？",
+      "reading": "なんばんせん ですか？",
+      "meaning_zh_hant": "請問是第幾月台？",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "emerging",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_001"
+      ]
+    },
+    "T03_CH02": {
+      "expression": "3番線です。",
+      "reading": "さんばんせん です。",
+      "meaning_zh_hant": "是第3月台。",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "assisted",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_002"
+      ]
+    },
+    "T03_CH03": {
+      "expression": "何時に出ますか？",
+      "reading": "なんじに でますか？",
+      "meaning_zh_hant": "請問幾點出發？",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "assisted",
+        "text_recall": "emerging",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_003"
+      ]
+    },
+    "T03_CH04": {
+      "expression": "遅れています。",
+      "reading": "おくれています。",
+      "meaning_zh_hant": "正在延誤、誤點了。",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "assisted",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_004"
+      ]
+    },
+    "T03_CH05": {
+      "expression": "10時に出ます。",
+      "reading": "じゅうじに でます。",
+      "meaning_zh_hant": "10點出發。",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_005"
+      ]
+    },
+    "T03_CH06": {
+      "expression": "はい、ありがとうございます。",
+      "reading": "はい、ありがとうございます。",
+      "meaning_zh_hant": "是的，非常謝謝您。",
+      "task_ids": [
+        "T03"
+      ],
+      "status_by_dimension": {
+        "reading": "unknown",
+        "text_recall": "unknown",
+        "oral_recall": "unknown",
+        "audio_comprehension": "unknown"
+      },
+      "audio_resource_ids": [
+        "AR_D27_T03_006"
       ]
     }
   },
@@ -3048,6 +3193,78 @@
       "contains_transcript_or_translation": true,
       "verified_at": null,
       "notes": "Day25學習者在T02任務中自行生成的大阪轉乘確認變體；作答後提供外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_001",
+      "text_exact": "何番線ですか？",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E4%BD%95%E7%95%AA%E7%B7%9A%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03教學時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_002",
+      "text_exact": "3番線です。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=3%E7%95%AA%E7%B7%9A%E3%81%A7%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03教學及角色扮演回覆時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_003",
+      "text_exact": "何時に出ますか？",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E4%BD%95%E6%99%82%E3%81%AB%E5%87%BA%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03教學時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_004",
+      "text_exact": "遅れています。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E9%81%85%E3%82%8C%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03教學及理解練習時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_005",
+      "text_exact": "10時に出ます。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=10%E6%99%82%E3%81%AB%E5%87%BA%E3%81%BE%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03角色扮演中站務員回覆時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
+    },
+    {
+      "audio_resource_id": "AR_D27_T03_006",
+      "text_exact": "はい、ありがとうございます。",
+      "language": "ja-JP",
+      "type": "external_tts_page",
+      "url": "https://translate.google.com/?sl=ja&tl=zh-TW&text=%E3%81%AF%E3%81%84%E3%80%81%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%80%82&op=translate",
+      "source": "Google 翻譯",
+      "availability_status": "known_service_unverified",
+      "contains_transcript_or_translation": true,
+      "verified_at": null,
+      "notes": "Day27 T03角色扮演後回饋時提供；Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。"
     }
   ],
   "review_queue": [
@@ -3080,10 +3297,10 @@
       "target_id": "R02_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D13Q03",
+      "last_observation_id": "D27Q01",
       "interval_days": 14,
       "stage": 5,
-      "due_date": "2027-01-02",
+      "due_date": "2027-01-16",
       "due_day": null,
       "status": "scheduled"
     },
@@ -3092,10 +3309,10 @@
       "target_id": "R02_CH02",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D13Q04",
-      "interval_days": 14,
-      "stage": 5,
-      "due_date": "2027-01-02",
+      "last_observation_id": "D27Q02",
+      "interval_days": 30,
+      "stage": 6,
+      "due_date": "2027-02-01",
       "due_day": null,
       "status": "scheduled"
     },
@@ -3272,10 +3489,10 @@
       "target_id": "C02_CH01",
       "dimension": "text_recall",
       "mode": "TEXT",
-      "last_observation_id": "D24Q01",
-      "interval_days": 3,
-      "stage": 3,
-      "due_date": "2027-01-02",
+      "last_observation_id": "D27Q03",
+      "interval_days": 7,
+      "stage": 4,
+      "due_date": "2027-01-09",
       "due_day": null,
       "status": "scheduled"
     },
@@ -3732,6 +3949,54 @@
       "interval_days": 7,
       "stage": 3,
       "due_date": "2027-01-07",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV58",
+      "target_id": "T03_CH01",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": "D27Q05",
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2027-01-03",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV59",
+      "target_id": "T03_CH02",
+      "dimension": "reading",
+      "mode": "TEXT",
+      "last_observation_id": "D27Q04",
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2027-01-03",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV60",
+      "target_id": "T03_CH03",
+      "dimension": "text_recall",
+      "mode": "TEXT",
+      "last_observation_id": "D27Q08",
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2027-01-03",
+      "due_day": null,
+      "status": "scheduled"
+    },
+    {
+      "review_id": "RV61",
+      "target_id": "T03_CH04",
+      "dimension": "reading",
+      "mode": "TEXT",
+      "last_observation_id": "D27Q07",
+      "interval_days": 1,
+      "stage": 1,
+      "due_date": "2027-01-03",
       "due_day": null,
       "status": "scheduled"
     }
@@ -14586,6 +14851,317 @@
       "audio_playback_observed": null,
       "audio_playback_self_reported": null,
       "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q01",
+      "session_id": "20270102-S01",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "R02",
+      "target_id": "R02_CH01",
+      "item_signature": "d27-rv03-buy-this-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": false,
+      "response_ms": null,
+      "retention_delay_days": 14,
+      "retention_contaminated": true,
+      "notes": "RV03到期複習；首次無提示TEXT羅馬拼音文字提取2/2。實際回答ko re o ku da sa i，與「これをください」相符。距D13Q03為14個日曆日；但D22S04I02於2026-12-28曾再次提取同句，retention_contaminated=true，不作乾淨14日保留測驗。未核驗回看及實際間隔時數。作答後提供既有AR_D13_RV03 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。僅TEXT文字提取，未測聽力、口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q02",
+      "session_id": "20270102-S01",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "R02",
+      "target_id": "R02_CH02",
+      "item_signature": "d27-rv04-yes-please-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": false,
+      "response_ms": null,
+      "retention_delay_days": 14,
+      "retention_contaminated": null,
+      "notes": "RV04到期複習；首次無提示TEXT羅馬拼音文字提取2/2。實際回答hai o ne ga i shi ma su，與「はい、お願いします」相符。距D13Q04為14個日曆日；未核驗實際間隔時數及是否回看，不能宣稱嚴格盲測。作答後提供既有AR_D13_RV04 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。僅TEXT文字提取，未測聽力、口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q03",
+      "session_id": "20270102-S01",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "C02",
+      "target_id": "C02_CH01",
+      "item_signature": "d27-rv19-card-payment-free-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": false,
+      "response_ms": null,
+      "retention_delay_days": 3,
+      "retention_contaminated": null,
+      "notes": "RV19到期複習；首次無提示TEXT羅馬拼音文字提取2/2。實際回答kaa do de o ne ga i shi ma su，與「カードでお願いします。」相符。距D24Q01為3個日曆日；未核驗實際間隔時數及是否回看。前次D24Q01首次1/2，本次排定複習首次2/2，依規則由3日推進至7日。作答後提供既有AR_D16_042 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。僅TEXT文字提取，未測聽力、口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q04",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03_CH02",
+      "item_signature": "d27-t03-platform-number-supported-check",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "assisted",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": true,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "T03教學中的月台號碼理解確認；日文「3番線です。」及中文意思已在作答前展示，學習者選擇3號月台正確。記為支架後文字理解練習2/2，不作獨立reading或聽力證據。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q05",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03_CH01",
+      "item_signature": "d27-t03-platform-question-immediate-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": false,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "T03當日即時文字提取；實際回答nan ban sen de su ka，與「何番線ですか？」相符，首次2/2。該句已在同課程前段示範，曾要求不回看但無法核驗是否回看；非延遲保留測驗。作答輪未重新呈現音訊入口；未測聽力、口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "unavailable",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": "本題作答輪未呈現音訊入口；相應語句在其他教學輪次曾提供朗讀入口。"
+    },
+    {
+      "observation_id": "D27Q06",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03_CH03",
+      "item_signature": "d27-t03-departure-question-meaning-check",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "assisted",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": true,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "T03出發時間問句理解確認；「何時に出ますか？」的假名、羅馬拼音及中文意思已先展示，學習者選B「列車幾點出發」正確。記為支架後文字概念確認2/2，不作獨立日語閱讀理解或聽力證據。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q07",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03_CH04",
+      "item_signature": "d27-t03-delay-notice-meaning-check",
+      "mode": "TEXT",
+      "dimension": "reading",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": 2,
+      "hint_level": 3,
+      "outcome": "assisted",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": true,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "T03列車誤點語句理解確認；「遅れています。」及中文意思已先展示，學習者選B「列車正在誤點」正確。記為支架後文字概念確認2/2，不作獨立日語閱讀理解或聽力證據。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null
+    },
+    {
+      "observation_id": "D27Q08",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03_CH03",
+      "item_signature": "d27-t03-departure-question-immediate-recall",
+      "mode": "TEXT",
+      "dimension": "text_recall",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": 2,
+      "practice_score": null,
+      "hint_level": 0,
+      "outcome": "success",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": false,
+      "speech_observed": false,
+      "transcript_visible": false,
+      "translation_used": false,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "T03角色扮演中即時文字提取；實際回答nan ji ni de ma su ka，對應「何時に出ますか？」且可辨識為正確問句，首次2/2。該句已在同課程前段示範，非延遲保留測驗；作答輪未重新呈現該句音訊入口。未測聽力、口說及發音。",
+      "event_type": "item",
+      "audio_resource_id": null,
+      "audio_delivery_type": "unavailable",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": "本題作答輪未呈現音訊入口；相應語句在其他教學輪次曾提供朗讀入口。"
+    },
+    {
+      "observation_id": "D27T01",
+      "session_id": "20270102-S02",
+      "date": "2027-01-02",
+      "learning_day_index": 27,
+      "task_id": "T03",
+      "target_id": "T03",
+      "item_signature": "d27-t03-tokyo-station-platform-destination-departure-multiturn",
+      "mode": "TEXT",
+      "dimension": "text_interaction",
+      "difficulty": "beginner",
+      "novelty": "trained",
+      "first_score": null,
+      "practice_score": null,
+      "hint_level": 3,
+      "outcome": "partial",
+      "repair_opportunity": false,
+      "repair_success": null,
+      "audio_presented": true,
+      "speech_observed": false,
+      "transcript_visible": true,
+      "translation_used": true,
+      "response_ms": null,
+      "retention_delay_days": null,
+      "retention_contaminated": null,
+      "notes": "Day27 T03東京車站多輪TEXT角色扮演。學習者自行輸入「nan ban sen de su ka」詢問月台；站務員回答「3番線です。」。學習者再使用既有T02語句「kono den sha wa Kyoto ni i ki ma su ka」確認目的地，並自行輸入「nan ji ni de ma su ka」詢問出發時間。站務員回答「10時に出ます。」（本模擬虛構時間），相關站務員台詞均附Google翻譯外部朗讀入口及中文／羅馬拼音支架。最後提示回答「はい、ありがとうございます。」時，學習者只回覆「hai」，表達肯定但未完成「謝謝」部分。Rubric：intent 2、key_information 1、interaction 1、task_result 1、repair null；5/8適用分數，62.5%，列partial。此為教學後同日、帶有直接翻譯及讀音支架的文字互動，不是獨立無支架任務成功；未確認學習者獨立辨識出發時間，也未在角色扮演中處理誤點分支。純聽力、口說、發音及實際語音互動未測。",
+      "event_type": "task",
+      "rubric": {
+        "intent": 2,
+        "key_information": 1,
+        "interaction": 1,
+        "task_result": 1,
+        "repair": null
+      },
+      "task_score_percent": 62.5,
+      "audio_resource_id": "AR_D27_T03_002",
+      "audio_delivery_type": "external_tts_page",
+      "audio_playback_observed": null,
+      "audio_playback_self_reported": null,
+      "audio_unavailable_reason": null,
+      "audio_resource_ids": [
+        "AR_D27_T03_002",
+        "AR_D19_002",
+        "AR_D27_T03_005",
+        "AR_D27_T03_006"
+      ]
     }
   ],
   "aggregates": [],
@@ -14945,42 +15521,42 @@
     "d26-rv24-three-oclock-text-recall",
     "d26-rv25-ten-oclock-until-text-recall",
     "d26-rv26-thirty-minutes-text-recall",
-    "d26-rv56-next-station-transfer-confirmation-text-recall"
+    "d26-rv56-next-station-transfer-confirmation-text-recall",
+    "d27-rv03-buy-this-free-recall",
+    "d27-rv04-yes-please-free-recall",
+    "d27-rv19-card-payment-free-recall",
+    "d27-t03-platform-number-supported-check",
+    "d27-t03-platform-question-immediate-recall",
+    "d27-t03-departure-question-meaning-check",
+    "d27-t03-delay-notice-meaning-check",
+    "d27-t03-departure-question-immediate-recall",
+    "d27-t03-tokyo-station-platform-destination-departure-multiturn"
   ],
   "milestones": [],
   "burden_reports": [],
   "in_progress": null,
   "next_action": {
-    "task_id": "R02",
+    "task_id": "R01",
     "target_dimension": "text_recall",
-    "activity": "下次從2027-01-02到期項目挑選1–3項無提示TEXT複習，優先RV03、RV04（基本購買請求）及RV19（信用卡付款）；時間允許時再處理N03的RV28–RV31及RV34。",
-    "reason": "Day26九項原到期複習已全部完成，首次作答均2/2。RV23–RV26各前進至14日間隔（2027-01-15）；RV56前進至7日間隔（2027-01-08）。下一批排定到期項目自2027-01-02開始。Can-do等級不因單句複習自動提升；本次均為TEXT，純聽力、口說及發音未測。",
-    "due_date": "2027-01-02",
+    "activity": "下次先從2027-01-03到期項目挑選1–3項無提示TEXT複習，優先RV01「すみません」及RV05「いりません」；時間允許時再複習T03的月台問句與出發時間問句。",
+    "reason": "Day27完成RV03、RV04、RV19三項到期複習，首次均2/2；RV03因12/28曾曝光同句，保留14日間隔至2027-01-16，RV04前進至30日（2027-02-01），RV19前進至7日（2027-01-09）。T03本次多輪文字任務為partial，並有四項T03短語複習於2027-01-03到期；需在不同情境及減少翻譯支架下再評估。純聽力、口說及發音仍未測。",
+    "due_date": "2027-01-03",
     "due_day": null
   },
   "session_notes": {
-    "session_id": "20270101-S01",
-    "date": "2027-01-01",
+    "session_id": "20270102-S02",
+    "date": "2027-01-02",
     "planned_minutes": 5,
     "actual_minutes": null,
     "self_reported_practice": [],
     "assessment_limitations": [
-      "Day26同一session完成九項首次無提示TEXT複習：RV16、RV45、RV14、RV02、RV23、RV24、RV25、RV26、RV56，均為2/2，合計18/18。四項時間／轉乘延伸複習已全部完成；此為單句文字提取，不是聽力、口說或發音測驗。",
-      "RV16：1000円です讀音提取2/2；距D22Q06四個日曆日，未核驗實際時數及期間是否回看／練習；下次2027-01-08。",
-      "RV45：駅はどこですか文字提取2/2；距D22Q07四個日曆日，但D22S04I05同日已重複提取同句，標記retention_contaminated=true；下次2027-01-15。",
-      "RV14：500円です讀音提取2/2；距D25Q02一個日曆日，為前次首次1/2、修正後的排定次日提取；未核驗實際時數及期間是否另行練習；下次2027-01-15。",
-      "RV02：もう一度お願いします文字提取2/2；距排程觀察D12Q01十四個日曆日，但D18Q11於2026-12-24曾提前提取同句，標記retention_contaminated=true；不能視為乾淨14日保留測驗；下次2027-01-31。",
-      "今日原排定RV23–RV26及RV56仍未完成，保留原2027-01-01排程，供下次優先挑選；不因時間結束而假定已複習。",
-      "四題回饋均提供精確相符的Google翻譯外部朗讀入口，非獨立音訊檔；服務及播放未驗證，學習者未自述聆聽。audio_playback_observed與audio_playback_self_reported均維持null；未測純聽力、口說及發音。",
-      "N02、T01、R01文字Can-do等級維持L3；未取得新的完整獨立任務升級證據。",
-      "計畫5分鐘，實際耗時未知；known_actual_minutes不增加。新增一個學習日及一個session。",
-      "RV23：何時ですか？首次2/2；距D19Q01七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
-      "RV24：三時です。首次2/2；距D19Q02七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
-      "RV25：十時までです。首次2/2；距D19Q03七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
-      "RV26：30分かかります。首次2/2；距D19Q04七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
-      "RV56：次の駅で乗り換えればいいですか？首次2/2；距D23Q01三個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-08。此為單句文字提取，不新增完整獨立多輪T02任務成功。",
-      "RV23–RV26及RV56回饋後均提供精確相符的既有Google翻譯外部朗讀入口，非獨立音訊檔；服務及播放未驗證，學習者未自述聆聽。audio_playback_observed與audio_playback_self_reported均維持null；未測純聽力、口說及發音。",
-      "本次為20270101-S01同日延續，不新增session、不增加active_dates；計畫分鐘維持5分鐘，實際耗時未知，known_actual_minutes不增加。"
+      "Day27新課程T03：學習月台問句、月台號碼回答、出發時間問句及誤點通知；所有新句均提供Google翻譯外部朗讀入口，非獨立音訊檔，服務及播放未驗證。",
+      "T03支架後文字確認：月台號碼3/3選擇正確；出發時間問句意思選擇B正確；誤點通知意思選擇B正確。後兩項及月台答案均在中文意思已展示後作答，記為練習確認，不作獨立reading或聽力證據。",
+      "T03當日即時文字提取：「何番線ですか？」2/2；角色扮演中「何時に出ますか？」2/2。兩句在同課程前段已示範，未核驗是否回看，不作延遲保留或嚴格盲測。",
+      "T03東京車站多輪TEXT角色扮演rubric 5/8（intent 2、key_information 1、interaction 1、task_result 1、repair null），結果partial。學習者能詢問月台、確認京都目的地及詢問出發時間；站務員回覆有羅馬拼音及中文支架。最後要求「是的，謝謝」時只回答hai，未完成感謝部分；未獨立確認出發時間，亦未在角色扮演中處理誤點分支。",
+      "T03文字Can-do暫定L3：能主動提出部分問題，但多輪任務仍有支架且部分完成；需在新情境中減少翻譯支架再次評估。口語等級維持null。",
+      "本session全程TEXT，無語音回答；未測純聽力、口說、發音、聲學表現或溝通修復。未收到學習者自述聆聽或跟念，audio_playback_observed與audio_playback_self_reported均維持null。",
+      "本session計畫5分鐘，實際耗時未知；不增加known_actual_minutes。此為2027-01-02當日第二個獨立session。"
     ]
   },
   "session_notes_history": [
@@ -15420,23 +15996,6 @@
       ]
     },
     {
-      "session_id": "20261226-S01",
-      "date": "2026-12-26",
-      "planned_minutes": 5,
-      "actual_minutes": null,
-      "self_reported_practice": [],
-      "assessment_limitations": [
-        "Day20 T02京都目的地問句無提示羅馬拼音文字提取2/2；名古屋轉乘指示文字變體理解2/2。",
-        "T02轉乘確認句首次完整提取1/2（reba誤作raba）；名古屋變體首次1/2（漏掉de），答案曝光後兩項補強均2/2。",
-        "T02多輪文字情境以中文支架及教學回饋完成，整體列assisted；尚未取得無支架的獨立完整多輪任務成功證據，文字L3維持。",
-        "RV13問價句首次2/2；距D12Q05的2026-12-18為8個日曆日，未核驗實際間隔時數或期間回看；下次14日間隔，2027-01-09。",
-        "RV28–RV31、RV34五項時間語塊首次10/10；距D16的2026-12-22為4個日曆日，未核驗實際間隔時數或期間回看；下次7日間隔，2027-01-02。",
-        "所有測驗均為TEXT羅馬拼音文字活動；外部朗讀入口均非獨立音訊，服務與播放未驗證，學習者未自述聽取；未測純聽力、口說及發音。",
-        "計畫5分鐘，實際耗時未知；不增加known_actual_minutes。",
-        "T02 RV52–RV54等未完成的讀解複習仍保留2026-12-26排程；其他到期項目依review_queue保留。"
-      ]
-    },
-    {
       "session_id": "20261227-S01",
       "date": "2026-12-27",
       "planned_minutes": 5,
@@ -15553,6 +16112,46 @@
         "進度檔另有RV16（1000円讀音）及RV45（駅はどこですか？文字提取）排定2026-12-31；Day25未完成，現標記為到期，保留供下次優先複習。",
         "本次為TEXT模式。課後提供的Google翻譯連結均為外部朗讀入口，非獨立音訊；服務及播放未驗證，學習者未自述聆聽。未測純聽力、口說及發音。",
         "計畫5分鐘，實際耗時未知；不增加known_actual_minutes。新增一個學習日及一個session。"
+      ]
+    },
+    {
+      "session_id": "20270101-S01",
+      "date": "2027-01-01",
+      "planned_minutes": 5,
+      "actual_minutes": null,
+      "self_reported_practice": [],
+      "assessment_limitations": [
+        "Day26同一session完成九項首次無提示TEXT複習：RV16、RV45、RV14、RV02、RV23、RV24、RV25、RV26、RV56，均為2/2，合計18/18。四項時間／轉乘延伸複習已全部完成；此為單句文字提取，不是聽力、口說或發音測驗。",
+        "RV16：1000円です讀音提取2/2；距D22Q06四個日曆日，未核驗實際時數及期間是否回看／練習；下次2027-01-08。",
+        "RV45：駅はどこですか文字提取2/2；距D22Q07四個日曆日，但D22S04I05同日已重複提取同句，標記retention_contaminated=true；下次2027-01-15。",
+        "RV14：500円です讀音提取2/2；距D25Q02一個日曆日，為前次首次1/2、修正後的排定次日提取；未核驗實際時數及期間是否另行練習；下次2027-01-15。",
+        "RV02：もう一度お願いします文字提取2/2；距排程觀察D12Q01十四個日曆日，但D18Q11於2026-12-24曾提前提取同句，標記retention_contaminated=true；不能視為乾淨14日保留測驗；下次2027-01-31。",
+        "今日原排定RV23–RV26及RV56仍未完成，保留原2027-01-01排程，供下次優先挑選；不因時間結束而假定已複習。",
+        "四題回饋均提供精確相符的Google翻譯外部朗讀入口，非獨立音訊檔；服務及播放未驗證，學習者未自述聆聽。audio_playback_observed與audio_playback_self_reported均維持null；未測純聽力、口說及發音。",
+        "N02、T01、R01文字Can-do等級維持L3；未取得新的完整獨立任務升級證據。",
+        "計畫5分鐘，實際耗時未知；known_actual_minutes不增加。新增一個學習日及一個session。",
+        "RV23：何時ですか？首次2/2；距D19Q01七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
+        "RV24：三時です。首次2/2；距D19Q02七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
+        "RV25：十時までです。首次2/2；距D19Q03七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
+        "RV26：30分かかります。首次2/2；距D19Q04七個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-15。",
+        "RV56：次の駅で乗り換えればいいですか？首次2/2；距D23Q01三個日曆日，未核驗實際時數及期間回看／練習；下次2027-01-08。此為單句文字提取，不新增完整獨立多輪T02任務成功。",
+        "RV23–RV26及RV56回饋後均提供精確相符的既有Google翻譯外部朗讀入口，非獨立音訊檔；服務及播放未驗證，學習者未自述聆聽。audio_playback_observed與audio_playback_self_reported均維持null；未測純聽力、口說及發音。",
+        "本次為20270101-S01同日延續，不新增session、不增加active_dates；計畫分鐘維持5分鐘，實際耗時未知，known_actual_minutes不增加。"
+      ]
+    },
+    {
+      "session_id": "20270102-S01",
+      "date": "2027-01-02",
+      "planned_minutes": 5,
+      "actual_minutes": null,
+      "self_reported_practice": [],
+      "assessment_limitations": [
+        "Day27到期複習RV03、RV04、RV19均首次無提示TEXT羅馬拼音文字提取2/2，合計6/6；未覆寫首次結果，沒有補強重試。",
+        "RV03「これをください」：回答ko re o ku da sa i，首次2/2。距D13Q03為14個日曆日；但D22S04I02於2026-12-28曾再次提取同句，標記retention_contaminated=true，不作乾淨14日保留測驗；依此保留14日間隔，下次2027-01-16。作答後提供既有AR_D13_RV03 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。",
+        "RV04「はい、お願いします」：回答hai o ne ga i shi ma su，首次2/2。距D13Q04為14個日曆日；未核驗實際間隔時數及是否回看，不能宣稱嚴格盲測。作答後提供既有AR_D13_RV04 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證；下次30日間隔，2027-02-01。",
+        "RV19「カードでお願いします」：回答kaa do de o ne ga i shi ma su，首次2/2。距D24Q01為3個日曆日；前次首次1/2後依規則縮短至3日，本次成功後推進至7日，排2027-01-09。未核驗實際間隔時數及是否回看。作答後提供既有AR_D16_042 Google翻譯外部朗讀入口，非獨立音訊；服務及播放未驗證。",
+        "本場為TEXT模式；所有答案均為羅馬拼音文字提取。沒有自述聆聽或跟念，未測純聽力、口說及發音。",
+        "計畫5分鐘，實際耗時未知；不增加known_actual_minutes。此為2027-01-02當日第一個session。"
       ]
     }
   ]
